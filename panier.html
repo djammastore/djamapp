@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Djamma - Mon Panier</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f98006",
+                        "background-light": "#f8f7f5",
+                        "background-dark": "#23190f",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .active-icon {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-[#181411] dark:text-white antialiased min-h-screen flex flex-col">
+<!-- Header -->
+<header class="sticky top-0 z-50 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-primary/10">
+<div class="flex items-center justify-between px-4 h-16 max-w-md mx-auto w-full">
+<button class="flex items-center justify-center size-10 rounded-full hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-2xl">arrow_back</span>
+</button>
+<h1 class="text-lg font-bold tracking-tight">Mon Panier</h1>
+<button class="flex items-center justify-center size-10 rounded-full hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-2xl">more_vert</span>
+</button>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 overflow-y-auto pb-40 max-w-md mx-auto w-full px-4 pt-4">
+<!-- Cart Items List -->
+<div class="space-y-4">
+<!-- Item 1 -->
+<div class="bg-white dark:bg-[#2d2114] p-3 rounded-lg shadow-sm border border-primary/5 flex gap-4 items-center">
+<div class="size-24 rounded-lg bg-cover bg-center shrink-0 border border-primary/10" data-alt="Handmade woven raffia bag in natural tones" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDq3BMsHD_Rnb56dNAZLa7njwfvQTTyr2VQ3MvDBrMz6H7mjr8m8sAKORVMNfGhdu2CS6uFe6yWlgFBbZ5AtYkROqpMBaZZF14u7vVMw6ky6qI4kXvzzqWDgexObEzzCdN9e2RNzOPn4WBEYmw4AStrNlDwSkvyzXNCbWrB6Bow0QuzdWEqD0fOMttjv-_3SRejWUFCn2pK1UJUa1SNe_A1dhe2ICcSvUsA0m99yqvjjqBw7LLESK8IPoc-RCqL3xuy-ALrCLW3FKcT');">
+</div>
+<div class="flex-1 flex flex-col justify-between h-24 py-1">
+<div class="flex justify-between items-start">
+<h3 class="font-semibold text-sm line-clamp-1">Sac en raphia artisanal</h3>
+<button class="text-red-500/80 hover:text-red-500">
+<span class="material-symbols-outlined text-xl">delete</span>
+</button>
+</div>
+<p class="text-primary font-bold">15 000 FC</p>
+<div class="flex items-center justify-between mt-auto">
+<div class="flex items-center bg-background-light dark:bg-background-dark rounded-full px-2 py-1 gap-4 border border-primary/10">
+<button class="size-6 flex items-center justify-center text-primary font-bold">-</button>
+<span class="text-xs font-semibold">1</span>
+<button class="size-6 flex items-center justify-center text-primary font-bold">+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="bg-white dark:bg-[#2d2114] p-3 rounded-lg shadow-sm border border-primary/5 flex gap-4 items-center">
+<div class="size-24 rounded-lg bg-cover bg-center shrink-0 border border-primary/10" data-alt="Traditional spices in small ceramic jars" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAKYk8r-PVkXnwEqgIO1VFy0fgYdoNYXK1PogEcTfLAbCFVuWE_0BTn_OLifzNhuTnVzVTzpqksiLKat55xfJ2qwdcYO43gRlPoN6nbpXqiWkrXBN5WwTl7ayvqLpgSos--82sS4U_s_pAkh9MjBuCKsc_rOkJSKwT_vi0bZN8eUkECF8SQcicjnHyfZCBm37ki82q5kzfk2hQlE0sx5pZXgQODP0D0FCEOl-LDtFm8CkFvclrYkhOnvjCFKb1PIfydmhGdreDFVsmh');">
+</div>
+<div class="flex-1 flex flex-col justify-between h-24 py-1">
+<div class="flex justify-between items-start">
+<h3 class="font-semibold text-sm line-clamp-1">Épices locales Djamma</h3>
+<button class="text-red-500/80 hover:text-red-500">
+<span class="material-symbols-outlined text-xl">delete</span>
+</button>
+</div>
+<p class="text-primary font-bold">2 500 FC</p>
+<div class="flex items-center justify-between mt-auto">
+<div class="flex items-center bg-background-light dark:bg-background-dark rounded-full px-2 py-1 gap-4 border border-primary/10">
+<button class="size-6 flex items-center justify-center text-primary font-bold">-</button>
+<span class="text-xs font-semibold">2</span>
+<button class="size-6 flex items-center justify-center text-primary font-bold">+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="bg-white dark:bg-[#2d2114] p-3 rounded-lg shadow-sm border border-primary/5 flex gap-4 items-center">
+<div class="size-24 rounded-lg bg-cover bg-center shrink-0 border border-primary/10" data-alt="Handcrafted african style jewelry necklace" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBDMOWn7vAUVcf8UCGTYrjPFHLDrLyeYoQQzYX9OBhAh0Oj2qweV-SdUi2lM3ZAPzQheZurTWa0dNkLLc4jdAPK7scMMy-tf8byCzR4BCIdtiWAqmyGmi30dOydrgeNCT6fOZ22J8fQou3OWyOZBnHXTHbEmaV_PZtfdfG2VIJmJEglTnMrMjo075E7_75urseFdwhAbZyYwlfubr1Kge0b3Q8N98SwpGuVr6bJOzoE1mkGq8k_ELiGknQ12O0ktzMoV6mn9HHf9toU');">
+</div>
+<div class="flex-1 flex flex-col justify-between h-24 py-1">
+<div class="flex justify-between items-start">
+<h3 class="font-semibold text-sm line-clamp-1">Collier Massaï Authentique</h3>
+<button class="text-red-500/80 hover:text-red-500">
+<span class="material-symbols-outlined text-xl">delete</span>
+</button>
+</div>
+<p class="text-primary font-bold">8 500 FC</p>
+<div class="flex items-center justify-between mt-auto">
+<div class="flex items-center bg-background-light dark:bg-background-dark rounded-full px-2 py-1 gap-4 border border-primary/10">
+<button class="size-6 flex items-center justify-center text-primary font-bold">-</button>
+<span class="text-xs font-semibold">1</span>
+<button class="size-6 flex items-center justify-center text-primary font-bold">+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Promo Code Placeholder -->
+<div class="mt-8 flex gap-3">
+<input class="flex-1 bg-white dark:bg-[#2d2114] border border-primary/20 rounded-lg px-4 text-sm focus:ring-primary focus:border-primary" placeholder="Code promo" type="text"/>
+<button class="bg-primary/10 text-primary font-semibold px-4 py-2 rounded-lg text-sm whitespace-nowrap">Appliquer</button>
+</div>
+</main>
+<!-- Bottom Sticky Section: Summary & Actions -->
+<div class="fixed bottom-0 left-0 right-0 bg-white dark:bg-background-dark border-t border-primary/10 pb-safe shadow-[0_-4px_20px_rgba(0,0,0,0.05)]">
+<div class="max-w-md mx-auto w-full px-6 py-4 space-y-4">
+<!-- Summary Details -->
+<div class="space-y-2">
+<div class="flex justify-between items-center text-sm">
+<span class="text-gray-500 dark:text-gray-400">Sous-total</span>
+<span class="font-medium">28 500 FC</span>
+</div>
+<div class="flex justify-between items-center text-sm">
+<span class="text-gray-500 dark:text-gray-400">Livraison</span>
+<span class="font-medium text-green-600">2 000 FC</span>
+</div>
+<div class="pt-2 border-t border-primary/5 flex justify-between items-center">
+<span class="font-bold text-lg">Total à payer</span>
+<span class="font-bold text-xl text-primary">30 500 FC</span>
+</div>
+</div>
+<!-- Main CTA -->
+<button class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-4 rounded-lg shadow-lg shadow-primary/20 flex items-center justify-center gap-2 transition-transform active:scale-95">
+                Passer à la caisse
+                <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+<!-- Bottom NavBar -->
+<nav class="flex justify-between items-center pt-2">
+<a class="flex flex-col items-center gap-1 text-gray-400" href="index.html">
+<span class="material-symbols-outlined text-2xl">home</span>
+<span class="text-[10px] font-medium uppercase tracking-wider">Accueil</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-gray-400" href="recherche.html">
+<span class="material-symbols-outlined text-2xl">search</span>
+<span class="text-[10px] font-medium uppercase tracking-wider">Recherche</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary" href="panier.html">
+<span class="material-symbols-outlined active-icon text-2xl">shopping_cart</span>
+<span class="text-[10px] font-bold uppercase tracking-wider">Panier</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-gray-400" href="favoris.html">
+<span class="material-symbols-outlined text-2xl">favorite</span>
+<span class="text-[10px] font-medium uppercase tracking-wider">Favoris</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-gray-400" href="profis.html">
+<span class="material-symbols-outlined text-2xl">person</span>
+<span class="text-[10px] font-medium uppercase tracking-wider">Profil</span>
+</a>
+</nav>
+</div>
+</div>
+</body></html>

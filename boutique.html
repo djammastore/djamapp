@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+
+<html lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Djamma Store - Boutique</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f98006",
+                        "background-light": "#f8f7f5",
+                        "background-dark": "#23190f",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#181411] dark:text-white antialiased">
+<!-- Header / Nav -->
+<header class="sticky top-0 z-50 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-primary/10">
+<div class="flex items-center p-4 justify-between max-w-2xl mx-auto">
+<div class="flex items-center gap-3">
+<button class="flex items-center justify-center size-10 rounded-full hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-2xl">arrow_back</span>
+</button>
+<h1 class="text-lg font-bold tracking-tight">Djamma Store</h1>
+</div>
+<div class="flex items-center gap-2">
+<button class="flex items-center justify-center size-10 rounded-full hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-2xl">search</span>
+</button>
+<button class="flex items-center justify-center size-10 rounded-full hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-2xl">share</span>
+</button>
+</div>
+</div>
+</header>
+<main class="max-w-2xl mx-auto pb-24">
+<!-- Hero Slider (Simulated) -->
+<section class="px-0 sm:px-4 py-2">
+<div class="relative group">
+<div class="aspect-[16/9] w-full overflow-hidden sm:rounded-xl shadow-lg relative bg-gray-200">
+<img class="w-full h-full object-cover" data-alt="Interior of a modern high-end fashion boutique" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2yHng5YfUKYXnshZOshkSjNDspkxJ5-w5jAHsDVlxOQTDey7xZj_F-RvBfRrU2vOHjaSkP_0JnuvyuH1wZ_QLApcdGU3CzVrpU8hAjnT2s6QPaG7zRBwxpvqMygOn2XV4kQ4kStj9x0KCmHnOOpPKtMLm6ax5yI_2uqJgss7SDLdw7lAv8Z8C37OQ0PGLeGsbonnLAg8kB4l7XsyaJrUHFQCcyJ8HvKbH7U18R9Qh8mZYV3Xn66xboyJqAq8HFvTwC3sXoonrjTie"/>
+<div class="absolute bottom-4 left-0 right-0 flex justify-center gap-2">
+<div class="size-2 rounded-full bg-white shadow-sm"></div>
+<div class="size-2 rounded-full bg-white/40 shadow-sm"></div>
+<div class="size-2 rounded-full bg-white/40 shadow-sm"></div>
+<div class="size-2 rounded-full bg-white/40 shadow-sm"></div>
+<div class="size-2 rounded-full bg-white/40 shadow-sm"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Store Info Section -->
+<section class="p-4 flex flex-col gap-4">
+<div class="flex justify-between items-start">
+<div class="flex gap-4 items-center">
+<div class="size-16 rounded-xl border-2 border-primary/10 overflow-hidden bg-white shadow-sm">
+<img class="w-full h-full object-cover" data-alt="Modern minimalist sneaker store logo icon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCx_9OamgKt4HyHZ38S2rlsLp1JDknUAmzpuGdI2cAVXorMERnDtCNF49GjFyZDofhAPY-JN1GyCqTX03g-AtURRSrHnFFZS_VFioJ0c9MZw2Bhi053hBbcx6mYFwm9w65p4f44EL7Yy-8vO_X5kfiSB1VbgicbbHRcPOhl6Ru-X8ZHbiR-f-GHdY90zcXsK4JOhKHKdMT9IloXY46V1eOAgPtiSali-FkzKw-at3uxxjBwITRrIMIKe7QDPTGPI4CR9o-pfTXvHx3d"/>
+</div>
+<div>
+<h2 class="text-2xl font-bold tracking-tight">Djamma Store</h2>
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-base fill-1">star</span>
+<span class="font-bold text-sm">4.8</span>
+<span class="text-[#8c755f] dark:text-gray-400 text-sm font-normal">(120+ avis)</span>
+</div>
+</div>
+</div>
+<button class="size-10 rounded-full border border-primary/20 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+</div>
+<!-- Badges Info -->
+<div class="grid grid-cols-2 gap-3 py-2">
+<div class="flex items-center gap-3 bg-white dark:bg-white/5 p-3 rounded-lg border border-primary/5">
+<div class="bg-primary/10 p-2 rounded-lg text-primary">
+<span class="material-symbols-outlined text-xl">schedule</span>
+</div>
+<div>
+<p class="text-[10px] text-[#8c755f] dark:text-gray-400 uppercase font-bold tracking-wider">Temps</p>
+<p class="text-sm font-semibold">30-45 min</p>
+</div>
+</div>
+<div class="flex items-center gap-3 bg-white dark:bg-white/5 p-3 rounded-lg border border-primary/5">
+<div class="bg-primary/10 p-2 rounded-lg text-primary">
+<span class="material-symbols-outlined text-xl">delivery_dining</span>
+</div>
+<div>
+<p class="text-[10px] text-[#8c755f] dark:text-gray-400 uppercase font-bold tracking-wider">Livraison</p>
+<p class="text-sm font-semibold">500 FC</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Category Menu (Sticky) -->
+<section class="sticky top-[72px] z-40 bg-background-light dark:bg-background-dark py-3 overflow-hidden border-b border-primary/5">
+<div class="flex gap-4 px-4 overflow-x-auto no-scrollbar items-center">
+<button class="bg-primary text-white px-5 py-2 rounded-full text-sm font-bold whitespace-nowrap shadow-md shadow-primary/20">Nouveautés</button>
+<button class="text-[#8c755f] dark:text-gray-400 px-5 py-2 rounded-full text-sm font-medium whitespace-nowrap hover:bg-primary/10 transition-colors">Promotions</button>
+<button class="text-[#8c755f] dark:text-gray-400 px-5 py-2 rounded-full text-sm font-medium whitespace-nowrap hover:bg-primary/10 transition-colors">Hommes</button>
+<button class="text-[#8c755f] dark:text-gray-400 px-5 py-2 rounded-full text-sm font-medium whitespace-nowrap hover:bg-primary/10 transition-colors">Femmes</button>
+<button class="text-[#8c755f] dark:text-gray-400 px-5 py-2 rounded-full text-sm font-medium whitespace-nowrap hover:bg-primary/10 transition-colors">Accessoires</button>
+</div>
+</section>
+<!-- Product Grid -->
+<section class="p-4">
+<h3 class="text-xl font-bold mb-4 px-1">Les Incontournables</h3>
+<div class="grid grid-cols-2 gap-4">
+<!-- Product Card 1 -->
+<div class="bg-white dark:bg-white/5 rounded-xl overflow-hidden border border-primary/5 shadow-sm group">
+<div class="relative aspect-square overflow-hidden bg-gray-100">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="High quality white cotton t-shirt lifestyle photo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuARhWXVGGyS4esct5kfp3TzH3VTgXzUDdieiPbkpuPNB6_Sa2v9Ob8Ocq4aOU8HkqkhS8uB2fEB3kEpfEcmIgTn5vfiXoUNRWlJaHPWQnpRPTdTljOaHPyCVgau-lFOFJonl-Q9Zs4XNBOku6WEIw7ZkU8Q__R3aXg--R-XyhJCuh5I7SQmkAqUUdKI5q3PB80uWPQwPHZOfws1lie5vDJYvH4UcE6Ej5LUr5xf1fxChk2r-IucMzfbPxmFnY8vwYHQLyJXeEbyz3ZZ"/>
+<div class="absolute top-2 left-2 bg-primary text-white text-[10px] font-bold px-2 py-1 rounded">NEW</div>
+</div>
+<div class="p-3">
+<h4 class="text-sm font-medium text-[#8c755f] dark:text-gray-400">Mode Homme</h4>
+<p class="font-bold text-[#181411] dark:text-white mt-0.5 line-clamp-1">T-shirt Premium Coton</p>
+<div class="flex justify-between items-center mt-3">
+<p class="font-bold text-primary">15 000 FC</p>
+<button class="bg-primary hover:bg-primary/90 text-white size-8 rounded-full flex items-center justify-center shadow-lg shadow-primary/20 transition-transform active:scale-90">
+<span class="material-symbols-outlined text-xl">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="bg-white dark:bg-white/5 rounded-xl overflow-hidden border border-primary/5 shadow-sm group">
+<div class="relative aspect-square overflow-hidden bg-gray-100">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Pair of designer denim shorts on model" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAossLgYNwATQ7Y2hskwpx-WfnQYr9B1TGbTfm078t_5XrcpvPNUTSog04uXqrJ4V21tKM8KIEoOSSzi2z7v9ewEeO7Eyy6E0Sw5XfkMLO0UQ_fMeHQKq6WCjmeKfxp1odRE6PN8K1i9i9CUw2Z13r1oQyvif_z39xrA35lHNcBwDmG5IaTSPozcVl-gOu2vWRCu7DzqDLP1cLX_K4Psjjn8NujdKCNGA7UTD5V24Vuu5oayq0OJ_Cgdz9Z9idKKKAOjrkzmIQJRrJ1"/>
+<div class="absolute top-2 left-2 bg-[#181411] text-white text-[10px] font-bold px-2 py-1 rounded">PROMO</div>
+</div>
+<div class="p-3">
+<h4 class="text-sm font-medium text-[#8c755f] dark:text-gray-400">Mode Femme</h4>
+<p class="font-bold text-[#181411] dark:text-white mt-0.5 line-clamp-1">Short Denim Vintage</p>
+<div class="flex justify-between items-center mt-3">
+<div>
+<p class="font-bold text-primary text-sm">12 500 FC</p>
+<p class="text-[10px] text-[#8c755f] line-through">18 000 FC</p>
+</div>
+<button class="bg-primary hover:bg-primary/90 text-white size-8 rounded-full flex items-center justify-center shadow-lg shadow-primary/20 transition-transform active:scale-90">
+<span class="material-symbols-outlined text-xl">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="bg-white dark:bg-white/5 rounded-xl overflow-hidden border border-primary/5 shadow-sm group">
+<div class="relative aspect-square overflow-hidden bg-gray-100">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Luxury leather handbag product display" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-oR9b4Qf3E9oajBGnoWip8YwW43V32DQuhZkNradYirB_kkR_Ss59tywJpLTTj8UAY6GB5bojQPV6aC4Nk4tvzhbWdt4vbHINRV4_RuuoWfftNYqyvAzy8kjMhLlL7Iley56yKdIMEvfT5UdmOVa4sq_vfhmpRLz6xtEQ7U7ADFNjflwSbPb9mV2RY4GqHomuRuKrhVy8OlrWyg_0HvBKw5HKvsumvwN4ogAc0hRWEbHNab7Vdnu3knKtB_HlQ-KVUCP5xpCyGLGD"/>
+</div>
+<div class="p-3">
+<h4 class="text-sm font-medium text-[#8c755f] dark:text-gray-400">Accessoires</h4>
+<p class="font-bold text-[#181411] dark:text-white mt-0.5 line-clamp-1">Sac à Main Cuir Lux</p>
+<div class="flex justify-between items-center mt-3">
+<p class="font-bold text-primary">45 000 FC</p>
+<button class="bg-primary hover:bg-primary/90 text-white size-8 rounded-full flex items-center justify-center shadow-lg shadow-primary/20 transition-transform active:scale-90">
+<span class="material-symbols-outlined text-xl">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product Card 4 -->
+<div class="bg-white dark:bg-white/5 rounded-xl overflow-hidden border border-primary/5 shadow-sm group">
+<div class="relative aspect-square overflow-hidden bg-gray-100">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Elegant women's designer shoes" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnlJkci1VWZcOxazTpdj8qG7kbqcNwAkYvJUQ7NkmPZL1ddijmZViO2zwUCkqW3vFUYCGevng1N_2JRqFfg4gM-FlUTAFbHp9nmpeKjtFAx3PaESfmD1mUKNexpoWwnqLGZ5aLlCUYxvQIIQR3tAPIYMWi1QhM_LWpstxUKeKqS6hSt6BJOpf07_ZcrUz4O7lPNw9ThagroGv82DP1FmXvgV4HuKwq6GRt14pAs1J0RroOwN7G-Ydxj_RBpe8GZ9DQxeGRKLrc8Oz2"/>
+</div>
+<div class="p-3">
+<h4 class="text-sm font-medium text-[#8c755f] dark:text-gray-400">Chaussures</h4>
+<p class="font-bold text-[#181411] dark:text-white mt-0.5 line-clamp-1">Escarpins Velours Noirs</p>
+<div class="flex justify-between items-center mt-3">
+<p class="font-bold text-primary">32 000 FC</p>
+<button class="bg-primary hover:bg-primary/90 text-white size-8 rounded-full flex items-center justify-center shadow-lg shadow-primary/20 transition-transform active:scale-90">
+<span class="material-symbols-outlined text-xl">add</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 right-0 bg-white dark:bg-background-dark border-t border-primary/10 px-4 pb-6 pt-2 z-50">
+<div class="flex justify-between items-center max-w-2xl mx-auto">
+<a class="flex flex-col items-center gap-1 text-[#8c755f] dark:text-gray-400" href="index.html">
+<span class="material-symbols-outlined text-2xl">home</span>
+<span class="text-[10px] font-bold uppercase tracking-tight">Accueil</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined text-2xl fill-1">storefront</span>
+<span class="text-[10px] font-bold uppercase tracking-tight">Boutiques</span>
+</a>
+<a class="relative flex flex-col items-center gap-1 text-[#8c755f] dark:text-gray-400" href="panier.html">
+<span class="material-symbols-outlined text-2xl">shopping_basket</span>
+<span class="absolute -top-1 -right-1 bg-primary text-white text-[8px] font-bold size-4 flex items-center justify-center rounded-full border-2 border-white dark:border-background-dark">2</span>
+<span class="text-[10px] font-bold uppercase tracking-tight">Panier</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-[#8c755f] dark:text-gray-400" href="favoris.html">
+<span class="material-symbols-outlined text-2xl">favorite</span>
+<span class="text-[10px] font-bold uppercase tracking-tight">Favoris</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-[#8c755f] dark:text-gray-400" href="profis.html">
+<span class="material-symbols-outlined text-2xl">person</span>
+<span class="text-[10px] font-bold uppercase tracking-tight">Profil</span>
+</a>
+</div>
+</nav>
+<!-- Floating Mini-Cart Indicator (Optional UI Polish) -->
+<div class="fixed bottom-24 right-4 z-40 sm:hidden">
+<button class="bg-primary text-white flex items-center gap-2 px-4 py-3 rounded-full shadow-xl shadow-primary/30 font-bold text-sm">
+<span class="material-symbols-outlined">shopping_cart</span>
+            27 500 FC
+        </button>
+</div>
+</body></html>

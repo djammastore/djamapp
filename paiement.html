@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Djamma - Paiement Sécurisé</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f98006",
+                        "background-light": "#f8f7f5",
+                        "background-dark": "#23190f",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .radio-custom:checked + div {
+            border-color: #f98006;
+            background-color: rgba(249, 128, 6, 0.05);
+        }
+        .radio-custom:checked + div .radio-dot {
+            background-color: #f98006;
+            border-color: #f98006;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display min-h-screen">
+<div class="max-w-md mx-auto bg-white dark:bg-background-dark min-h-screen flex flex-col shadow-sm">
+<!-- TopAppBar -->
+<header class="sticky top-0 z-10 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-gray-100 dark:border-white/10 px-4 py-4 flex items-center justify-between">
+<button class="flex items-center justify-center size-10 rounded-full hover:bg-gray-100 dark:hover:bg-white/5 transition-colors">
+<span class="material-symbols-outlined text-gray-900 dark:text-white">arrow_back</span>
+</button>
+<h1 class="text-[#181411] dark:text-white text-lg font-bold">Paiement</h1>
+<div class="size-10"></div> <!-- Spacer for centering -->
+</header>
+<main class="flex-1 overflow-y-auto pb-24">
+<!-- Order Summary -->
+<section class="p-4">
+
+<a class="flex flex-col items-center gap-1 text-primary group" href="panier.html">
+<button class="flex size-11 items-center justify-center rounded-xl bg-white/90 backdrop-blur-md shadow-lg text-slate-800 ">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+</a>
+
+<h2 class="text-[#181411] dark:text-white text-base font-bold mb-3">Récapitulatif de la commande</h2>
+<div class="bg-gray-50 dark:bg-white/5 rounded-xl p-4 border border-gray-100 dark:border-white/5">
+<div class="flex justify-between items-start mb-4">
+<div>
+<p class="text-sm text-gray-500 dark:text-gray-400">Commande #DJ-8829</p>
+<p class="text-xs text-gray-400 dark:text-gray-500">2 articles • Livraison incluse</p>
+</div>
+<div class="bg-primary/10 text-primary px-2 py-1 rounded text-[10px] font-bold uppercase tracking-wider">
+                            En attente
+                        </div>
+</div>
+<div class="flex justify-between items-end border-t border-gray-200 dark:border-white/10 pt-3">
+<span class="text-sm font-medium text-gray-600 dark:text-gray-300">Total à payer</span>
+<span class="text-2xl font-bold text-[#181411] dark:text-white">45.500 FC</span>
+</div>
+</div>
+</section>
+<!-- Payment Methods -->
+<section class="p-4">
+<h2 class="text-[#181411] dark:text-white text-base font-bold mb-4">Choisir le mode de paiement</h2>
+<div class="space-y-3">
+<!-- Mobile Money -->
+<label class="block cursor-pointer">
+<input checked="" class="hidden radio-custom" name="payment_method" type="radio" value="mobile_money"/>
+<div class="flex items-center justify-between p-4 rounded-xl border-2 border-gray-100 dark:border-white/5 bg-white dark:bg-white/5 transition-all">
+<div class="flex items-center gap-4">
+<div class="size-10 flex items-center justify-center bg-primary/10 rounded-lg">
+<span class="material-symbols-outlined text-primary">smartphone</span>
+</div>
+<div>
+<p class="text-sm font-bold text-gray-900 dark:text-white">Mobile Money</p>
+<p class="text-xs text-gray-500 dark:text-gray-400">Orange Money, Airtel Money</p>
+</div>
+</div>
+<div class="radio-dot size-5 rounded-full border-2 border-gray-300 dark:border-white/20 flex items-center justify-center">
+<div class="size-2 rounded-full bg-white"></div>
+</div>
+</div>
+</label>
+<!-- Credit Card -->
+<label class="block cursor-pointer">
+<input class="hidden radio-custom" name="payment_method" type="radio" value="card"/>
+<div class="flex items-center justify-between p-4 rounded-xl border-2 border-gray-100 dark:border-white/5 bg-white dark:bg-white/5 transition-all">
+<div class="flex items-center gap-4">
+<div class="size-10 flex items-center justify-center bg-gray-100 dark:bg-white/10 rounded-lg text-gray-600 dark:text-gray-300">
+<span class="material-symbols-outlined">credit_card</span>
+</div>
+<div>
+<p class="text-sm font-bold text-gray-900 dark:text-white">Carte Bancaire</p>
+<p class="text-xs text-gray-500 dark:text-gray-400">Visa, Mastercard</p>
+</div>
+</div>
+<div class="radio-dot size-5 rounded-full border-2 border-gray-300 dark:border-white/20 flex items-center justify-center">
+<div class="size-2 rounded-full bg-white"></div>
+</div>
+</div>
+</label>
+<!-- Cash on Delivery -->
+<label class="block cursor-pointer">
+<input class="hidden radio-custom" name="payment_method" type="radio" value="cash"/>
+<div class="flex items-center justify-between p-4 rounded-xl border-2 border-gray-100 dark:border-white/5 bg-white dark:bg-white/5 transition-all">
+<div class="flex items-center gap-4">
+<div class="size-10 flex items-center justify-center bg-gray-100 dark:bg-white/10 rounded-lg text-gray-600 dark:text-gray-300">
+<span class="material-symbols-outlined">payments</span>
+</div>
+<div>
+<p class="text-sm font-bold text-gray-900 dark:text-white">Cash à la livraison</p>
+<p class="text-xs text-gray-500 dark:text-gray-400">Payer à la réception</p>
+</div>
+</div>
+<div class="radio-dot size-5 rounded-full border-2 border-gray-300 dark:border-white/20 flex items-center justify-center">
+<div class="size-2 rounded-full bg-white"></div>
+</div>
+</div>
+</label>
+</div>
+</section>
+<!-- Payment Details Form -->
+<section class="p-4 pt-2">
+<div class="bg-gray-50 dark:bg-white/5 rounded-xl p-5 border border-dashed border-gray-300 dark:border-white/20">
+<div class="space-y-4">
+<div>
+<label class="block text-xs font-semibold text-gray-600 dark:text-gray-400 mb-1">Numéro de téléphone Mobile Money</label>
+<div class="relative">
+<div class="absolute inset-y-0 left-0 flex items-center pl-3 pointer-events-none text-gray-400">
+<span class="text-sm font-bold">+225</span>
+</div>
+<input class="w-full bg-white dark:bg-background-dark border-gray-200 dark:border-white/10 rounded-lg pl-14 py-3 text-sm focus:ring-primary focus:border-primary dark:text-white" placeholder="00 00 00 00 00" type="tel"/>
+</div>
+</div>
+<p class="text-[10px] text-gray-500 dark:text-gray-400 flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">info</span>
+                            Un code de confirmation vous sera envoyé par SMS.
+                        </p>
+</div>
+</div>
+</section>
+<!-- Trust Badges -->
+<footer class="p-6 text-center space-y-4">
+<div class="flex items-center justify-center gap-6 opacity-60 grayscale hover:grayscale-0 transition-all">
+<img class="h-6" data-alt="Logo de sécurité Visa" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDMzelUprnYivefgcSWdK1KJL2DyjYjO-we50kW4G3fgSv9Ock5WU5oQuwBSqVqq53zLOyK9qIva7chZawbzLHFeEo0Ieqm-hJxARBt46DiIcOQef_lAZwsYP0gqDUJ-e3DmOGFoS0RLCJMaFsg065mUaMbO2zOn9VyFuRNogxM4Dmjt5GfVT8pkKrwf-a8ozsZkQVXdK9kfQo56c0zSCav07M6ZHkDfZsN4wxcnq76YLO8mkVoeQZIyrLi_028QAu5kRTxxiPXVRJE"/>
+<img class="h-6" data-alt="Logo de sécurité Mastercard" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAamxO9fWI4clpEBM6-1uIKYEYtoIgC3YrWXIzQ_fgMHxwWelwKt6xMmfG9QbBiZ3MmDfemhDEPOOW8uQVwkIfBf3tIN97BA1UqE8zqxyJJtdMLqw22hctIvb6-PXK6GerI2yvL_lROx9at9bg0-b2xCcxCvBouX5tzw36F3SdKq3zUZHzBxvxitoI2uRNA7zBwR2o8iFYUHXi6Wm09w-wGg6HeIuH0VZRZes0qgQyyzgeRVl0L6cxMTd8aPE9bfJkdIezv6uq-o64i"/>
+<img class="h-6" data-alt="Logo de sécurité PCI DSS" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAud3UdFtsMlW6yWcDi_OMsYc6AD6t7BtnHWkws3WM6-zsmuxAL7wmC3H-1q2Ru57d0FxfQIjHzAcvPmEYERABowPFUhGOR87r3iAUS6qEqFSVfXFrep5PyZjHdfuuJOEwLaKFqVCXw3nYjjB5ACwWfTbifF-X8gyPJTJefe-GZPgmYmuUzvk8rLI7QkUKAN5Y4rbfAH-QTPUaLafPxIwlRY0_kWMY1Om3zvSfTiUT_4Zv8qArZd74cYY0R_0sCtAwgiMMAOfjwiBTO"/>
+</div>
+<div class="flex items-center justify-center gap-2 text-[#181411] dark:text-white/60">
+<span class="material-symbols-outlined text-green-500 text-lg">verified_user</span>
+<span class="text-[11px] font-medium uppercase tracking-widest">Paiement 100% Sécurisé</span>
+</div>
+</footer>
+</main>
+<!-- Fixed Action Button -->
+<div class="fixed bottom-0 left-0 right-0 max-w-md mx-auto p-4 bg-white/90 dark:bg-background-dark/90 backdrop-blur-md border-t border-gray-100 dark:border-white/5">
+<button class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-4 rounded-xl transition-all shadow-lg shadow-primary/20 flex items-center justify-center gap-2 active:scale-95">
+<span>Confirmer le Paiement</span>
+<span class="material-symbols-outlined">lock</span>
+</button>
+</div>
+</div>
+</body></html>

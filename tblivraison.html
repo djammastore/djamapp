@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Djamma - Gestion des Livraisons</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f98006",
+                        "background-light": "#f8f7f5",
+                        "background-dark": "#23190f",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.75rem", // 12px
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .fill-icon {
+            font-variation-settings: 'FILL' 1;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-[#181411] dark:text-white font-display min-h-screen pb-24">
+<!-- Header Section -->
+<header class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md px-4 py-4 border-b border-primary/10">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="bg-primary p-2 rounded-lg text-white">
+<span class="material-symbols-outlined text-2xl">local_shipping</span>
+</div>
+<div>
+<h1 class="text-xl font-bold tracking-tight">Djamma</h1>
+<p class="text-xs font-medium text-primary uppercase tracking-wider">Gestion des Livraisons</p>
+</div>
+</div>
+<div class="flex gap-2">
+<button class="p-2 rounded-full bg-white dark:bg-zinc-800 shadow-sm border border-primary/5">
+<span class="material-symbols-outlined text-zinc-600 dark:text-zinc-300">search</span>
+</button>
+<button class="p-2 rounded-full bg-white dark:bg-zinc-800 shadow-sm border border-primary/5 relative">
+<span class="material-symbols-outlined text-zinc-600 dark:text-zinc-300">notifications</span>
+<span class="absolute top-2 right-2.5 w-2 h-2 bg-red-500 rounded-full border-2 border-white"></span>
+</button>
+</div>
+</div>
+</header>
+<main class="max-w-md mx-auto px-4 py-6 space-y-6">
+<!-- Summary Stats -->
+<section class="grid grid-cols-3 gap-3">
+<div class="bg-white dark:bg-zinc-800 p-4 rounded shadow-sm border border-primary/5 flex flex-col items-center text-center">
+<span class="text-xs font-semibold text-zinc-500 dark:text-zinc-400 mb-1">En cours</span>
+<span class="text-2xl font-bold text-primary">12</span>
+<span class="text-[10px] text-green-500 font-medium mt-1">+5%</span>
+</div>
+<div class="bg-white dark:bg-zinc-800 p-4 rounded shadow-sm border border-primary/5 flex flex-col items-center text-center">
+<span class="text-xs font-semibold text-zinc-500 dark:text-zinc-400 mb-1">Livrées</span>
+<span class="text-2xl font-bold text-zinc-800 dark:text-white">45</span>
+<span class="text-[10px] text-green-500 font-medium mt-1">+10%</span>
+</div>
+<div class="bg-white dark:bg-zinc-800 p-4 rounded shadow-sm border border-primary/5 flex flex-col items-center text-center">
+<span class="text-xs font-semibold text-zinc-500 dark:text-zinc-400 mb-1">Retardées</span>
+<span class="text-2xl font-bold text-red-500">02</span>
+<span class="text-[10px] text-red-400 font-medium mt-1">-2%</span>
+</div>
+</section>
+<!-- Live Map Section -->
+<section class="space-y-3">
+<div class="flex items-center justify-between px-1">
+<h2 class="text-lg font-bold">Localisation en direct</h2>
+<button class="text-primary text-sm font-semibold flex items-center gap-1">
+                    Agrandir <span class="material-symbols-outlined text-sm">open_in_full</span>
+</button>
+</div>
+<div class="relative w-full h-48 bg-zinc-200 dark:bg-zinc-700 rounded-xl overflow-hidden shadow-inner border border-zinc-200 dark:border-zinc-700">
+<div class="absolute inset-0 bg-cover bg-center opacity-80" data-alt="Carte de la ville avec marqueurs de livraison" data-location="Abidjan" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCe8XEVOiggokfj4u3ceK5aWuIZTQ-asPA0LvLOPtKoxyMlboiN42mgrhsFmOLU3Kt1tVxyZgzcGnpWLGrucM3d_nFIkiEk-up3H8Tqh6X_qs0YIkbvnUVwPrZcZ9fTeoyYTFb2RPvIrq_yoxJMw1_8LtMcaanTys9rnSONR2Xg7CJJmbbnVPNn2KZhDW_6WvN6T0WZ2dIYFAv058qWJqln1oeOnRlW-bY4CRLSXLSQQD_3mM0EPUMLmC9FlxfD3wgq1rELxxsdiCFy');">
+</div>
+<!-- Delivery Markers -->
+<div class="absolute top-1/2 left-1/3 -translate-x-1/2 -translate-y-1/2">
+<div class="relative flex flex-col items-center">
+<div class="bg-primary text-white p-1 rounded-full shadow-lg border-2 border-white animate-bounce">
+<span class="material-symbols-outlined text-sm fill-icon">moped</span>
+</div>
+<div class="bg-white/90 dark:bg-zinc-800/90 backdrop-blur px-2 py-0.5 rounded text-[10px] font-bold mt-1 shadow-sm">Moussa</div>
+</div>
+</div>
+<div class="absolute top-1/3 right-1/4 -translate-x-1/2 -translate-y-1/2">
+<div class="relative flex flex-col items-center">
+<div class="bg-zinc-500 text-white p-1 rounded-full shadow-lg border-2 border-white">
+<span class="material-symbols-outlined text-sm fill-icon">moped</span>
+</div>
+<div class="bg-white/90 dark:bg-zinc-800/90 backdrop-blur px-2 py-0.5 rounded text-[10px] font-bold mt-1 shadow-sm">Jean</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Active Couriers -->
+<section class="space-y-3">
+<h2 class="text-lg font-bold px-1">Livreurs Actifs</h2>
+<div class="flex gap-4 overflow-x-auto pb-2 scrollbar-hide no-scrollbar">
+<!-- Courier 1 -->
+<div class="flex flex-col items-center min-w-[70px] space-y-2">
+<div class="relative">
+<img alt="Moussa" class="w-14 h-14 rounded-full border-2 border-green-500 p-0.5 bg-white dark:bg-zinc-800" data-alt="Photo de profil du livreur Moussa" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfCpKrr-J1IQyE3KiKxvxQEIb79Q87GgdAYhl9ChCy9R69bhlJYYjxOsShCe6cIrWSOKkxNtnGZXjmXcrf-KYEmPtIFbyhIvRBESZSq3Hy8pM8HqO1Y8xPTLd5rvJoQRNZnNIuJIqYGDGbIemFA9wte1GXvTcjpXSvtKgHXBcCYMYCKxS3JRWNtui0F6ey-FuOJ_I6yTpjkh-vhsSO0W3jjTxqDdNGRvoYrgoh798LRzClH7dRKUPFUww8-kSBkxX2BC88DHbJBWoH"/>
+<span class="absolute bottom-0 right-0 w-3.5 h-3.5 bg-green-500 border-2 border-white dark:border-zinc-800 rounded-full"></span>
+</div>
+<div class="text-center">
+<p class="text-xs font-bold truncate w-16">Moussa</p>
+<p class="text-[10px] text-green-600 font-medium">Dispo</p>
+</div>
+</div>
+<!-- Courier 2 -->
+<div class="flex flex-col items-center min-w-[70px] space-y-2">
+<div class="relative">
+<img alt="Jean" class="w-14 h-14 rounded-full border-2 border-primary p-0.5 bg-white dark:bg-zinc-800" data-alt="Photo de profil du livreur Jean" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCoBDi4GajfmdAgLyM0HatawvhXuC-ROdbwgtfcVfzinrfRq2oysUZmHjbei8tErllN_WcWeo9hmUfmz-GI834Wj4LJZLzw2_a6BFTyK3cuWbj_PyHS2C3PoNwDmPlQKCBzOnh5V40046lT4bAoE3z3tHrLrBUW3ayn4k_t_TsEz4nxa70avCJMur1cEf_-M3nVNcRXJZ-Cn7sZclu0SD4x-ly34CvnULd8kOZo_zitYGFgTZmZE5nVdgV3vT5Pdj1gukB_2vA2NZE4"/>
+<span class="absolute bottom-0 right-0 w-3.5 h-3.5 bg-primary border-2 border-white dark:border-zinc-800 rounded-full"></span>
+</div>
+<div class="text-center">
+<p class="text-xs font-bold truncate w-16">Jean</p>
+<p class="text-[10px] text-primary font-medium">Course</p>
+</div>
+</div>
+<!-- Courier 3 -->
+<div class="flex flex-col items-center min-w-[70px] space-y-2">
+<div class="relative">
+<img alt="Alassane" class="w-14 h-14 rounded-full border-2 border-green-500 p-0.5 bg-white dark:bg-zinc-800" data-alt="Photo de profil du livreur Alassane" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2CHr9G6Dd9Seg3qZ_GdTXFEBnZIAxCFjoH80JNCIZdg9gfUrH01jlXE6Kg4b40Lc97FR0ZaXkc4WG81jZ-XcJjDA2X4Hoj9Mw2r6Dc4CO8Zp_1O9wk_y6E_oPyBSoLV87B6V6QYQ6DgfxE39poUbl7uLaXVNgV-Qq225zGxWZ3RZIH47wzM2IM88Cn_5Ub7Ys-n4ZlE8MASTfG55XhfrIiiQ00edLsFK16ds75beceE8iohfctFfHImnfjjHZWV-0zs5LbqbmfAuK"/>
+<span class="absolute bottom-0 right-0 w-3.5 h-3.5 bg-green-500 border-2 border-white dark:border-zinc-800 rounded-full"></span>
+</div>
+<div class="text-center">
+<p class="text-xs font-bold truncate w-16">Alassane</p>
+<p class="text-[10px] text-green-600 font-medium">Dispo</p>
+</div>
+</div>
+<!-- Courier 4 -->
+<div class="flex flex-col items-center min-w-[70px] space-y-2">
+<div class="relative">
+<img alt="Fatou" class="w-14 h-14 rounded-full border-2 border-primary p-0.5 bg-white dark:bg-zinc-800" data-alt="Photo de profil de la livreuse Fatou" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBL5g_tfBzmsOdioE5D4jA_AY1XH2DW8O9F4tdqBJ8Ucu4yVjuVZ-ZoInl-BlWJIocxWCM1TmqFJ0aPjG6LL-LQh-LxVZdvQW_u9PcdGEjYCz8pVUbRxe22j8Qy-WC69fsCkSVGax4T9S7ihdWU_55uwY3af8EdYNxaaVMTpDThPKX-Sgv8VAGrMoYMVY7bbYUw3o3iiqD9aY7BT3uByEmGj1lw6BqNyRRgbda3tqn-hN1SFBvKB5Ej1B4KKgYWNNDLiE9G52VGL0Hr"/>
+<span class="absolute bottom-0 right-0 w-3.5 h-3.5 bg-primary border-2 border-white dark:border-zinc-800 rounded-full"></span>
+</div>
+<div class="text-center">
+<p class="text-xs font-bold truncate w-16">Fatou</p>
+<p class="text-[10px] text-primary font-medium">Course</p>
+</div>
+</div>
+<!-- Courier 5 -->
+<div class="flex flex-col items-center min-w-[70px] space-y-2">
+<div class="relative">
+<img alt="Koffi" class="w-14 h-14 rounded-full border-2 border-zinc-300 dark:border-zinc-600 p-0.5 bg-white dark:bg-zinc-800" data-alt="Photo de profil du livreur Koffi" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVHfMNgzhenzoWxkKMtr5rJEabPL9uj0oF0rZywrEmQChNspwWQf76JFzshsr-GdI44TommJXe0hvPTOnWU9Z_kisFKwxz6kxBdlj4-41kFWnkjaA92wYzTtlRPoxM0oTQJSdCf8tUZKlA1soa_OX9lzSy8gnPWXhzJnsMLewIAVg5NW9-m-qB6CY5IAzl37V7_BreBE2eW2_n4xhDRNglAOPf6l76gIFQ2wKjHzQT3o_7wcVrCNLitJfbpbWHHaSOBv4U2TLptKLP"/>
+<span class="absolute bottom-0 right-0 w-3.5 h-3.5 bg-zinc-400 border-2 border-white dark:border-zinc-800 rounded-full"></span>
+</div>
+<div class="text-center">
+<p class="text-xs font-bold truncate w-16 text-zinc-400">Koffi</p>
+<p class="text-[10px] text-zinc-400 font-medium">Offline</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Commandes Section -->
+<section class="space-y-4">
+<div class="flex items-center justify-between px-1">
+<h2 class="text-lg font-bold">Commandes à livrer</h2>
+<div class="flex items-center gap-1 text-zinc-400">
+<span class="material-symbols-outlined text-lg">filter_list</span>
+</div>
+</div>
+<!-- Order Card 1 -->
+<div class="bg-white dark:bg-zinc-800 p-4 rounded shadow-sm border border-primary/5 space-y-3">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-bold text-sm">#ORD-9012</h3>
+<p class="text-xs text-zinc-500 dark:text-zinc-400">Client: Amadou K.</p>
+</div>
+<span class="bg-zinc-100 dark:bg-zinc-700 text-zinc-600 dark:text-zinc-300 text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wide">En attente</span>
+</div>
+<div class="flex items-center justify-between pt-2 border-t border-zinc-50 dark:border-zinc-700">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-lg">store</span>
+<span class="text-xs font-medium truncate w-32">Boutique Fashion Plus</span>
+</div>
+<button class="bg-primary/10 text-primary px-3 py-1.5 rounded-lg text-xs font-bold">Assigner</button>
+</div>
+</div>
+<!-- Order Card 2 -->
+<div class="bg-white dark:bg-zinc-800 p-4 rounded shadow-sm border border-primary/5 space-y-3">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-bold text-sm">#ORD-8945</h3>
+<p class="text-xs text-zinc-500 dark:text-zinc-400">Client: Mariam S.</p>
+</div>
+<span class="bg-orange-100 dark:bg-orange-900/30 text-orange-600 dark:text-orange-400 text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wide">Ramassage</span>
+</div>
+<div class="flex items-center justify-between pt-2 border-t border-zinc-50 dark:border-zinc-700">
+<div class="flex items-center gap-2">
+<img class="w-5 h-5 rounded-full" data-alt="Avatar livreur" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4hQO6jJ6DHa2WGImjhrVjQh99DILvYWSj5jdzK9KZrKFNa96Nc-NkFe7hmXUqY3AA6OOqMWlUn3PBRIpvNIbdqeka00w3G49ew2E2ZYY1KaeVYM_nwMYWtEG_3GRr9f_lea2tAaTezsMo7dJEUK65-1bQtqrlNWZJxc1Z8viRvqtQr2OaJEw47CBSvMDe3BVelhaKaKYvLWy4gMoDopCYeJxiM_ZPvSmxXbwd6wAwugqHm-VhDVAb3aqtlUJGmBqaSg5Sv9lWTIbj"/>
+<span class="text-xs font-medium">Livreur: Moussa</span>
+</div>
+<div class="text-[10px] font-bold text-zinc-400">ETA: 15 min</div>
+</div>
+</div>
+<!-- Order Card 3 -->
+<div class="bg-white dark:bg-zinc-800 p-4 rounded shadow-sm border border-primary/5 space-y-3">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-bold text-sm">#ORD-8821</h3>
+<p class="text-xs text-zinc-500 dark:text-zinc-400">Client: Dr. Traoré</p>
+</div>
+<span class="bg-primary text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wide">En route</span>
+</div>
+<div class="flex items-center justify-between pt-2 border-t border-zinc-50 dark:border-zinc-700">
+<div class="flex items-center gap-2">
+<img class="w-5 h-5 rounded-full" data-alt="Avatar livreur" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCA2FB5H6y3B8sTMiI9PFlSpqxKOScsmDSY-EDIHoR1nHh35Qoey0JQXJg7bPtcnZs72nQ95HmZaRbjooL5G0naHzSrBCmE79szzND11ssFCSct9zRPyiM8YHjO2A_qMhzrVRCAw657gBgsjWBlAnV0htkMjWipZ46U78mu3Ch_B7dIVlZIn0i2DN5xKsuZCiZ2pnLnzUsKiOlYF6pTpy-3kIbTWctfiQ3Kth5c-cELeUsMy5XnYPyueF4VjwNrPjmhPQ60WGUc6Fae"/>
+<span class="text-xs font-medium">Livreur: Jean</span>
+</div>
+<button class="text-primary rounded-lg">
+<span class="material-symbols-outlined">map</span>
+</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Floating Action Button -->
+<button class="fixed bottom-24 right-6 w-14 h-14 bg-primary text-white rounded-full shadow-xl flex items-center justify-center transition-transform active:scale-95 z-40">
+<span class="material-symbols-outlined text-2xl">add</span>
+</button>
+<!-- Navigation Bar -->
+<nav class="fixed bottom-0 left-0 right-0 bg-white dark:bg-zinc-900 border-t border-zinc-100 dark:border-zinc-800 px-6 py-2 pb-6 z-50">
+<div class="flex justify-between items-center max-w-md mx-auto">
+<a class="flex flex-col items-center gap-1 text-zinc-400 hover:text-primary" href="globaltb.html">
+<span class="material-symbols-outlined">grid_view</span>
+<span class="text-[10px] font-medium">Dashboard</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary" href="tblivraison.html">
+<span class="material-symbols-outlined fill-icon">local_shipping</span>
+<span class="text-[10px] font-medium">Livraisons</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-zinc-400 hover:text-primary" href="livraison.html">
+<span class="material-symbols-outlined">group</span>
+<span class="text-[10px] font-medium">Livreurs</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-zinc-400 hover:text-primary" href="profil.html">
+<span class="material-symbols-outlined">account_circle</span>
+<span class="text-[10px] font-medium">Profil</span>
+</a>
+</div>
+</nav>
+<style>
+        /* Hide scrollbar for Chrome, Safari and Opera */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        /* Hide scrollbar for IE, Edge and Firefox */
+        .no-scrollbar {
+            -ms-overflow-style: none;  /* IE and Edge */
+            scrollbar-width: none;  /* Firefox */
+        }
+    </style>
+</body></html>

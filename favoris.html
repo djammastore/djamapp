@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+
+<html lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f98006",
+                        "background-light": "#f8f7f5",
+                        "background-dark": "#23190f",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined.fill {
+            font-variation-settings: 'FILL' 1;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#181411] dark:text-white min-h-screen flex flex-col">
+<!-- Top Navigation Bar -->
+<header class="sticky top-0 z-50 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-gray-200 dark:border-white/10 px-4 py-4">
+<div class="max-w-md mx-auto flex items-center justify-between">
+<h1 class="text-xl font-bold tracking-tight">Mes Favoris <span class="text-sm font-normal text-gray-500 dark:text-gray-400 ml-1">(12 articles)</span></h1>
+<button class="p-2 hover:bg-gray-100 dark:hover:bg-white/10 rounded-full transition-colors">
+<span class="material-symbols-outlined">search</span>
+</button>
+</div>
+</header>
+<!-- Main Content: Product Grid -->
+<main class="flex-1 max-w-md mx-auto w-full p-4 pb-24">
+<!-- Categories Filter (Optional but adds to UI richness) -->
+<div class="flex gap-2 overflow-x-auto pb-6 scrollbar-hide">
+<button class="bg-primary text-white px-4 py-2 rounded-full text-sm font-medium whitespace-nowrap">Tout</button>
+<button class="bg-white dark:bg-white/5 border border-gray-200 dark:border-white/10 px-4 py-2 rounded-full text-sm font-medium whitespace-nowrap">Vêtements</button>
+<button class="bg-white dark:bg-white/5 border border-gray-200 dark:border-white/10 px-4 py-2 rounded-full text-sm font-medium whitespace-nowrap">Électronique</button>
+<button class="bg-white dark:bg-white/5 border border-gray-200 dark:border-white/10 px-4 py-2 rounded-full text-sm font-medium whitespace-nowrap">Maison</button>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<!-- Product Card 1 -->
+<div class="flex flex-col gap-2 relative group">
+<div class="relative aspect-[4/5] rounded-xl overflow-hidden bg-gray-100 dark:bg-white/5">
+<img class="w-full h-full object-cover" data-alt="Robe d'été jaune fluide sur mannequin" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVLs6oTUpJsqBr3rNJ6MqtjY1J8RVFBbS1oMuL4Mya8v706Y-a8Wz6cMOsNZhE38dqxP3Q1fePExNc6QLzbCWTdm33Wwtavb57WbJBjeshgz-FDj0oBwiRBe490-IlVB1eVhZbV7O7nabDy42BzWAAzJdKhBLQgK4ojBamzs6wY6EZd-c8z461cMteVvggophNcNURLKgqmKzKD05sFHhTxVukSx2Z_8SJlpYW0jyTtfelKy4WMTXv4GvjRnQrMwibw9DEy51sxvNX"/>
+<button class="absolute top-2 right-2 bg-white/90 dark:bg-black/50 backdrop-blur-sm p-1.5 rounded-full shadow-sm text-primary">
+<span class="material-symbols-outlined fill text-xl">favorite</span>
+</button>
+</div>
+<div class="px-1">
+<h3 class="text-sm font-medium leading-tight line-clamp-1">Robe d'été Fleurie</h3>
+<p class="text-base font-bold text-primary mt-1">15.000 FC</p>
+<button class="mt-2 w-full bg-primary/10 hover:bg-primary text-primary hover:text-white transition-colors py-2 rounded-lg text-xs font-bold flex items-center justify-center gap-1">
+<span class="material-symbols-outlined text-sm">shopping_bag</span>
+                        AJOUTER
+                    </button>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="flex flex-col gap-2 relative group">
+<div class="relative aspect-[4/5] rounded-xl overflow-hidden bg-gray-100 dark:bg-white/5">
+<img class="w-full h-full object-cover" data-alt="Montre connectée minimaliste argentée et blanche" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVdqY3V7h_PCpCFDNp06llSm4KXGOYXdZEkay-pEXE91zPC3r5xTccmXP5SNBzyKVyKfNcyHbsCa7jZrMHIqw_QEi586gEdGDWtSAeMWJ_xBzqwo1eDcLGEQsd-f929m9tNMvxcBEVKoUdenWENxWxVYCY0dzJQDOTbm3la1hrbL3opPcZOwc3vYJxHeO53QMS_LBfKAj_sZ-mp4QbegBekjdNXnh_kTLvx0C2QfebAJeMQfuNaxInDAldkBkzG1TBdnZj3ujK10pK"/>
+<button class="absolute top-2 right-2 bg-white/90 dark:bg-black/50 backdrop-blur-sm p-1.5 rounded-full shadow-sm text-primary">
+<span class="material-symbols-outlined fill text-xl">favorite</span>
+</button>
+</div>
+<div class="px-1">
+<h3 class="text-sm font-medium leading-tight line-clamp-1">Montre Connectée X</h3>
+<p class="text-base font-bold text-primary mt-1">45.000 FC</p>
+<button class="mt-2 w-full bg-primary/10 hover:bg-primary text-primary hover:text-white transition-colors py-2 rounded-lg text-xs font-bold flex items-center justify-center gap-1">
+<span class="material-symbols-outlined text-sm">shopping_bag</span>
+                        AJOUTER
+                    </button>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="flex flex-col gap-2 relative group">
+<div class="relative aspect-[4/5] rounded-xl overflow-hidden bg-gray-100 dark:bg-white/5">
+<img class="w-full h-full object-cover" data-alt="Baskets de sport rouges design moderne" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAb5pE_bK0eN7WYLvGZ5BqvTm3IAkR6WTEzVCOEiS58D1EEreM0_-TMX3J1X99YUdGzIBrCglmltx71I1aliU0cYqEcxPbMRqIiBeiCR_nW8WVE5M7-LFtj_pB6gGtkLbrcshENsbR3blY1Xccl9ZAlvAvG8izcCuQtFPqCv85t4aSInwjYSwpggRjAb0-Qh9P-Axs8leYtnWxE9WneixcrXYJH-NigcIbAbcI56Tq9uiHGd1DsW1rwd_HQRSCF4r3U5VeV28f1Xr5v"/>
+<button class="absolute top-2 right-2 bg-white/90 dark:bg-black/50 backdrop-blur-sm p-1.5 rounded-full shadow-sm text-primary">
+<span class="material-symbols-outlined fill text-xl">favorite</span>
+</button>
+</div>
+<div class="px-1">
+<h3 class="text-sm font-medium leading-tight line-clamp-1">Baskets Sport Red</h3>
+<p class="text-base font-bold text-primary mt-1">32.500 FC</p>
+<button class="mt-2 w-full bg-primary/10 hover:bg-primary text-primary hover:text-white transition-colors py-2 rounded-lg text-xs font-bold flex items-center justify-center gap-1">
+<span class="material-symbols-outlined text-sm">shopping_bag</span>
+                        AJOUTER
+                    </button>
+</div>
+</div>
+<!-- Product Card 4 -->
+<div class="flex flex-col gap-2 relative group">
+<div class="relative aspect-[4/5] rounded-xl overflow-hidden bg-gray-100 dark:bg-white/5">
+<img class="w-full h-full object-cover" data-alt="Casque audio sans fil noir premium" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDWvzjFmyW5uWrBN1bi16KeBAclktz_WXNXI5hCC6RSNaFl-GBxxEDV_1W_zx9XVkbQ1HlkwewvUx5CdHPzwBtvCQsL-xIQcfYQG3TR176IDRj5UzCyCcoVdblYcRoE5-OglVPxcplmEUfA9N4lH4Cx7bqgUpwO_MQvv-cMRxuUsY3SIwzlYPo6V49nUi-smTnf8EmUISTSValsh9sTSXl4PzmkiauMgRNxK7ihjDWwiLoCT6Hdagqk6Z6H9z7-YHuen7BVsTUZlMgZ"/>
+<button class="absolute top-2 right-2 bg-white/90 dark:bg-black/50 backdrop-blur-sm p-1.5 rounded-full shadow-sm text-primary">
+<span class="material-symbols-outlined fill text-xl">favorite</span>
+</button>
+</div>
+<div class="px-1">
+<h3 class="text-sm font-medium leading-tight line-clamp-1">Casque Audio Premium</h3>
+<p class="text-base font-bold text-primary mt-1">75.000 FC</p>
+<button class="mt-2 w-full bg-primary/10 hover:bg-primary text-primary hover:text-white transition-colors py-2 rounded-lg text-xs font-bold flex items-center justify-center gap-1">
+<span class="material-symbols-outlined text-sm">shopping_bag</span>
+                        AJOUTER
+                    </button>
+</div>
+</div>
+<!-- Product Card 5 -->
+<div class="flex flex-col gap-2 relative group">
+<div class="relative aspect-[4/5] rounded-xl overflow-hidden bg-gray-100 dark:bg-white/5">
+<img class="w-full h-full object-cover" data-alt="Ensemble de vêtements pliés couleurs neutres" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZqYXlwy_BsFPLjY0hPMHxCEFSi92Aie-4GmYctbJca8CxYX8Sgsx2XzbHulsfTb_mY4PjQCbP_Ap-ENMBWA1pHtl3UOC2D1ePnIj-oCU6G1cMNpD1t89rklQA14Kjp3ObrbF3I6lF8TSaeCRxx8llkQrRCEbHkhTQRZThU1ASZ5JToc2Rp_K6wv3_o4WG1OFRFx8NotmgJIoBZghykUnjb5_g9Kpb0QBcjLyKZa5TehUcHt820YmvP09UEasadxDrIB3pCHu6uVVt"/>
+<button class="absolute top-2 right-2 bg-white/90 dark:bg-black/50 backdrop-blur-sm p-1.5 rounded-full shadow-sm text-primary">
+<span class="material-symbols-outlined fill text-xl">favorite</span>
+</button>
+</div>
+<div class="px-1">
+<h3 class="text-sm font-medium leading-tight line-clamp-1">Pack Basiques Coton</h3>
+<p class="text-base font-bold text-primary mt-1">12.000 FC</p>
+<button class="mt-2 w-full bg-primary/10 hover:bg-primary text-primary hover:text-white transition-colors py-2 rounded-lg text-xs font-bold flex items-center justify-center gap-1">
+<span class="material-symbols-outlined text-sm">shopping_bag</span>
+                        AJOUTER
+                    </button>
+</div>
+</div>
+<!-- Product Card 6 -->
+<div class="flex flex-col gap-2 relative group">
+<div class="relative aspect-[4/5] rounded-xl overflow-hidden bg-gray-100 dark:bg-white/5">
+<img class="w-full h-full object-cover" data-alt="Produits de soin cosmétique sur fond clair" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYsXSfSgFxcBvmLZdy8-AI8EtlMlgUBqujnFVZduEORZAtRY1zfkLtp6WzqkUvAwSKq9gu_Xse0FVDM9JvNftEn5s9KWzraVy2jIt6PaxleceQQuwg-KuHTZ4c5dL_w8QbsPUYbIj0UCYAAYSMYIWXS8Rda5_8ohNE79uIF3Br6tYcsNr_dpNQUEjiMQqbfHg8vaOjSD6H1B7_VkHqPXU5TT5hIYrR6GVM2yhha7sjMuDneRoMdGDY-3KdRtGLgV0Ryh0lioEak6_a"/>
+<button class="absolute top-2 right-2 bg-white/90 dark:bg-black/50 backdrop-blur-sm p-1.5 rounded-full shadow-sm text-primary">
+<span class="material-symbols-outlined fill text-xl">favorite</span>
+</button>
+</div>
+<div class="px-1">
+<h3 class="text-sm font-medium leading-tight line-clamp-1">Sérum Éclat Visage</h3>
+<p class="text-base font-bold text-primary mt-1">9.500 FC</p>
+<button class="mt-2 w-full bg-primary/10 hover:bg-primary text-primary hover:text-white transition-colors py-2 rounded-lg text-xs font-bold flex items-center justify-center gap-1">
+<span class="material-symbols-outlined text-sm">shopping_bag</span>
+                        AJOUTER
+                    </button>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 right-0 bg-white dark:bg-background-dark border-t border-gray-200 dark:border-white/10 pb-6 pt-2 px-6 z-50">
+<div class="max-w-md mx-auto flex justify-between items-center">
+<a class="flex flex-col items-center gap-1 text-gray-400" href="index.html">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px] font-medium">Accueil</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-gray-400" href="categorie.html">
+<span class="material-symbols-outlined">grid_view</span>
+<span class="text-[10px] font-medium">Catégories</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary" href="favoris.html">
+<span class="material-symbols-outlined fill">favorite</span>
+<span class="text-[10px] font-bold">Favoris</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-gray-400 relative" href="panier.html">
+<span class="material-symbols-outlined">shopping_bag</span>
+<span class="text-[10px] font-medium">Panier</span>
+<span class="absolute -top-1 -right-1 bg-primary text-white text-[8px] w-4 h-4 rounded-full flex items-center justify-center font-bold">3</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-gray-400" href="profis.html">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-medium">Profil</span>
+</a>
+</div>
+</nav>
+</body></html>

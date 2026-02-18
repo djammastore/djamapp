@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+
+<html lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#f98006",
+              "background-light": "#f8f7f5",
+              "background-dark": "#23190f",
+            },
+            fontFamily: {
+              "display": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<title>Djamma - Catégories</title>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .category-card:active {
+            transform: scale(0.98);
+            transition: transform 0.1s ease;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-[#181411] dark:text-white antialiased">
+<div class="relative flex min-h-screen w-full flex-col max-w-md mx-auto bg-white dark:bg-background-dark shadow-2xl overflow-x-hidden">
+<!-- Header -->
+<header class="sticky top-0 z-10 flex items-center justify-between bg-white/80 dark:bg-background-dark/80 backdrop-blur-md px-4 py-4 border-b border-primary/10">
+<h1 class="text-2xl font-bold tracking-tight text-[#181411] dark:text-white">Catégories</h1>
+<button class="flex h-10 w-10 items-center justify-center rounded-full bg-primary/10 text-primary hover:bg-primary hover:text-white transition-colors">
+<span class="material-symbols-outlined">search</span>
+</button>
+</header>
+<!-- Main Content -->
+<main class="flex-1 px-4 pt-4 pb-24">
+<!-- Featured Categories Grid -->
+<div class="grid grid-cols-2 gap-4">
+<!-- Alimentation -->
+<div class="category-card group relative overflow-hidden rounded-xl bg-primary/5 p-1 shadow-sm border border-primary/10">
+<div class="aspect-square w-full rounded-lg overflow-hidden bg-white dark:bg-zinc-800">
+<img alt="Alimentation" class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-110" data-alt="Assortment of fresh organic vegetables and fruits" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4eZgtvu1PEbdBEwF-5Mq5kCJAERhNAUPWc08SkA5BKe98MP8AtO8NofZjJkjWPNtQH9klJPh32iIchBjagL26BGNm525m4QbZc0s5Jjn6My9ERGetlTVguINam04AD-GqiplGeeI_zFzcRF3DDWquAxeV6dxqR8di9kxaHpPpQ9JJAQGVizqg4tdCU7Q5yJT98kIOdt614f8j8YP4IO0-xqLI8WdIDDF1KJYXam8YKao3E5jEh_xwgHppHvPJuVdzAvHdVBS867NU"/>
+</div>
+<div class="p-3 text-center">
+<p class="font-semibold text-sm text-[#181411] dark:text-zinc-100">Alimentation</p>
+</div>
+</div>
+<!-- Mode -->
+<div class="category-card group relative overflow-hidden rounded-xl bg-primary/5 p-1 shadow-sm border border-primary/10">
+<div class="aspect-square w-full rounded-lg overflow-hidden bg-white dark:bg-zinc-800">
+<img alt="Mode" class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-110" data-alt="Modern fashion apparel on a clothing rack" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVM9xXh7U7C4aUoj_iaCSLl-DBmo_gt5IPXA2wTOP1mRp14qxH6e1DibsKk9WNJjrn39KM8PGrnaBdUi7KIUm5UuH1UMnkxdYMLthrzis3EHWe4ggDyVrbkgbjczom_AwmI38IA4bDDhNkV2Mp9ppiWVjO7xi-RibNjSlCKS-UucvGiaNYIChDTJx-JgVo9MIYVW0CWzbx04RKzZ9GqmL7ijseZXpGkBKG7lDiZ-2gpaqQNJvL-qLRQCG_enJJJa4aFcPS06QrBjGL"/>
+</div>
+<div class="p-3 text-center">
+<p class="font-semibold text-sm text-[#181411] dark:text-zinc-100">Mode</p>
+</div>
+</div>
+<!-- Électronique -->
+<div class="category-card group relative overflow-hidden rounded-xl bg-primary/5 p-1 shadow-sm border border-primary/10">
+<div class="aspect-square w-full rounded-lg overflow-hidden bg-white dark:bg-zinc-800">
+<img alt="Électronique" class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-110" data-alt="Latest electronic gadgets including a laptop and smartphone" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhIoCm6zLbxnYEFSaeznaI79UREpRZvfTyEUdodKlZTmLn5oqHImOL9e7MIULFtKmeF-rf93zfh3BpFBi3KKE8ZQCRUyb8jdEO0YoYUVD7wDupUNCQ1UzQtdnj66BVQZ0NdPirNtoyG4sYuJzMdYjljO-HzZP7TuAzP-_KKrs58fP7lYQSNcUkF-KlBcJ1Z82Lb3y-qF_NoA5JqZmyFzsnaCejQCUDhozqsIBL9CCbYweg6bNAYGw_L2myVZI2dZmNt308O4TBG5ol"/>
+</div>
+<div class="p-3 text-center">
+<p class="font-semibold text-sm text-[#181411] dark:text-zinc-100">Électronique</p>
+</div>
+</div>
+<!-- Beauté & Soins -->
+<div class="category-card group relative overflow-hidden rounded-xl bg-primary/5 p-1 shadow-sm border border-primary/10">
+<div class="aspect-square w-full rounded-lg overflow-hidden bg-white dark:bg-zinc-800">
+<img alt="Beauté &amp; Soins" class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-110" data-alt="Luxury skincare products and cosmetic bottles" src="https://lh3.googleusercontent.com/aida-public/AB6AXuByhOiLrAjf7nZbi8Tzd7qCR13jcYqURsWdq16gtX30o_eHQa09JJSWa1AsdtFlZQ_Uzd7_Wg-4UIG0KD0ffoz_nIYwMZxSxUQ54sUjZsNREukSPqpJFg3mwZBzu-jL4IExf_2-KvLvMGS0YpqxZqSZvXEzrP9rvv-gfBJNfgHSl3_02Cd0J_pE7yicKHKVCwKYilBAyFuX4rfior_l-r575KHul7d6uiexe2wAgL7iGbpl5dEsWXI_oz6IomR_F3lV_Z3RJ5QcLoKp"/>
+</div>
+<div class="p-3 text-center">
+<p class="font-semibold text-sm text-[#181411] dark:text-zinc-100">Beauté &amp; Soins</p>
+</div>
+</div>
+<!-- Maison & Bureau -->
+<div class="category-card group relative overflow-hidden rounded-xl bg-primary/5 p-1 shadow-sm border border-primary/10">
+<div class="aspect-square w-full rounded-lg overflow-hidden bg-white dark:bg-zinc-800">
+<img alt="Maison &amp; Bureau" class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-110" data-alt="Modern home office workspace with minimalist furniture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSLemEUy02C2GZrlxw5LunhOohz6vFbHRN1Xqa8TqHgWcn6A8wpNOxbSL8wCiINi_Nj73dOUPrkwkvP4w3zfYzobE-eYzd7Z5mgGL2ZES5nd-I2dCJEqytTm3Q-6DTmeFuodxTqxJLOhKVhXB7XRsLrfbvNMxCfqFgcOcK-tXa6Do7D0-TEQKC_BC9-vnaxE4VYhpTAfv11fLwSqJacYQRPxc7kwQX4rQOEAaT7Ty0SihC9tqtrXyGOLsx04sMvGt2aqrQUPB_oVlx"/>
+</div>
+<div class="p-3 text-center">
+<p class="font-semibold text-sm text-[#181411] dark:text-zinc-100">Maison &amp; Bureau</p>
+</div>
+</div>
+<!-- Sports & Loisirs -->
+<div class="category-card group relative overflow-hidden rounded-xl bg-primary/5 p-1 shadow-sm border border-primary/10">
+<div class="aspect-square w-full rounded-lg overflow-hidden bg-white dark:bg-zinc-800">
+<img alt="Sports &amp; Loisirs" class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-110" data-alt="Professional sports equipment and fitness gear" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAs7rH58qDCLDs3RIHqWnV_U5KoyvKoSQkvHglLMcJfRHsY6BlbyqkaY3D7jR75VG48aCa8qynQehiY8nxJqwe19XaxQmQsud5JUEvFxN2_tSB3k1pToZPFfHNsEeOy-HzETkFtmxtPMzWL6VtZ9FsiGfPdG4Z2m7WUoW6JE0xW_mEkcgApyRe0TzfsnBow-WCXaqojzOEeMRuZ2z20_KKoExwk4YX1eKSwNNaK1EauY9ogN4eQqRSpYyIMGjZ7uutJuQOQyZS5Azbl"/>
+</div>
+<div class="p-3 text-center">
+<p class="font-semibold text-sm text-[#181411] dark:text-zinc-100">Sports &amp; Loisirs</p>
+</div>
+</div>
+<!-- Jouets & Enfants -->
+<div class="category-card group relative overflow-hidden rounded-xl bg-primary/5 p-1 shadow-sm border border-primary/10">
+<div class="aspect-square w-full rounded-lg overflow-hidden bg-white dark:bg-zinc-800">
+<img alt="Jouets &amp; Enfants" class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-110" data-alt="Colorful wooden children's toys and educational blocks" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUTjgTX_lu8FCGVJoBUsiugW0SBfjo9Ohp1QkCZK_mUnDhQknfsWfnY5ujDgTbLLZpEX3cqzjYAZW5TqIwC8Yvvz9y3sE6CElEVy4ZXW0pDpr2U_YlTSrkVK5El5iLnm1lSJqfeYKnR3gVfWMPM0KKZeG0Vt_ecBXwxZkjQuTbqeJXOl5K0YoIKHCCIbAhTEGevqco1CymXnnufGajkHvoggTtDBt1d1Q9X19LX_-ION_1cGqll7TvA-GE2r-7L-SF-NqlwPKW3LXU"/>
+</div>
+<div class="p-3 text-center">
+<p class="font-semibold text-sm text-[#181411] dark:text-zinc-100">Jouets &amp; Enfants</p>
+</div>
+</div>
+<!-- Automobile -->
+<div class="category-card group relative overflow-hidden rounded-xl bg-primary/5 p-1 shadow-sm border border-primary/10">
+<div class="aspect-square w-full rounded-lg overflow-hidden bg-white dark:bg-zinc-800">
+<img alt="Automobile" class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-110" data-alt="Luxury car details and automotive accessories" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_zOn8Qn52Iia7wzZCX516FjoVObuysW30QhsQI0kX6TP95q_i5nwZ5REYVUYi6NSts20otL_hwvvbE4-WaMi8s_gP6k6SQkNSlq19xuIUYqGOarS9dGqkVfCgu8LkAa5TtFIhRK7kEUAq15Mhnh95CJjXlz5-fdcqJ6JxjOAFBVLXn7knu3KImWbSoh6K_aFcbeSQdJnsJ3VQ_CTIGih0yMe4HsfjoDIKei5LMqjWrJt1D9Xyn6_DNHdYc2uDzmVpL1jc9MPpXvIE"/>
+</div>
+<div class="p-3 text-center">
+<p class="font-semibold text-sm text-[#181411] dark:text-zinc-100">Automobile</p>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-md bg-white dark:bg-background-dark border-t border-zinc-100 dark:border-zinc-800 px-2 pb-6 pt-3 flex justify-between items-center z-50">
+<a class="flex flex-1 flex-col items-center gap-1 text-zinc-400 hover:text-primary transition-colors" href="index.html">
+<span class="material-symbols-outlined text-[26px]">home</span>
+<span class="text-[10px] font-medium uppercase tracking-wider">Accueil</span>
+</a>
+<a class="flex flex-1 flex-col items-center gap-1 text-primary" href="categorie.html">
+<span class="material-symbols-outlined text-[26px]" style="font-variation-settings: 'FILL' 1">grid_view</span>
+<span class="text-[10px] font-bold uppercase tracking-wider">Catégories</span>
+</a>
+<a class="flex flex-1 flex-col items-center gap-1 text-zinc-400 hover:text-primary transition-colors" href="panier.html">
+<span class="material-symbols-outlined text-[26px]">shopping_cart</span>
+<span class="text-[10px] font-medium uppercase tracking-wider">Panier</span>
+</a>
+<a class="flex flex-1 flex-col items-center gap-1 text-zinc-400 hover:text-primary transition-colors" href="favoris.html">
+<span class="material-symbols-outlined text-[26px]">favorite</span>
+<span class="text-[10px] font-medium uppercase tracking-wider">Favoris</span>
+</a>
+<a class="flex flex-1 flex-col items-center gap-1 text-zinc-400 hover:text-primary transition-colors" href="profis.html">
+<span class="material-symbols-outlined text-[26px]">person</span>
+<span class="text-[10px] font-medium uppercase tracking-wider">Profil</span>
+</a>
+</nav>
+</div>
+</body></html>

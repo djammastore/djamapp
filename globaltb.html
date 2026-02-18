@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+
+<html lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Djamma - Admin Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f98006",
+                        "background-light": "#f8f7f5",
+                        "background-dark": "#23190f",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-[#181411] font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col max-w-md mx-auto bg-white dark:bg-background-dark shadow-2xl overflow-x-hidden pb-20">
+<!-- Header -->
+<div class="flex items-center bg-white dark:bg-background-dark p-4 sticky top-0 z-10 border-b border-gray-100 dark:border-gray-800 justify-between">
+<div class="flex size-10 shrink-0 items-center overflow-hidden rounded-full ring-2 ring-primary/20">
+<div class="bg-center bg-no-repeat aspect-square bg-cover size-10" data-alt="Photo de profil de l'administrateur" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDfAnrcaN9gFAy6WYuHGZp0CiNBBPnNYUh_zKvQxGAAcfMCWtkkI4Q85IFzHq6kT-lmBbcniSaJSNiOJQ6qtZxAIbbVTMFA5yz8nXK71opxHi1CdZLVh4_ZKlin1fo5q9oq8OHOq9QosQWNw12HvD4Smq67RSChV_5mnBNbaZUCfj9FBAmphdjGHjcnOpzndVBMsC5iqLo7FMbsD4InAYlIpIxjRyOtBYFGzrwKpQqvxhxRxYN2zqpNPW_WPOkHvIUNP_sXEvTyJLeY");'></div>
+</div>
+<div class="flex flex-col ml-3 flex-1">
+<h2 class="text-[#181411] dark:text-white text-lg font-bold leading-tight tracking-tight">Djamma Admin</h2>
+<p class="text-xs text-gray-500">Tableau de Bord Global</p>
+</div>
+<div class="flex gap-2">
+<button class="relative flex items-center justify-center size-10 rounded-full bg-background-light dark:bg-gray-800 text-gray-600 dark:text-gray-300">
+<span class="material-symbols-outlined">notifications</span>
+<span class="absolute top-2 right-2 flex h-2 w-2 rounded-full bg-primary"></span>
+</button>
+</div>
+</div>
+<!-- Alerts Section -->
+<div class="px-4 pt-6 pb-2">
+<div class="flex items-center justify-between mb-3">
+<h3 class="text-base font-bold dark:text-white">Alertes Système</h3>
+<span class="text-xs font-semibold text-primary bg-primary/10 px-2 py-1 rounded-full">7 Actions</span>
+</div>
+<div class="flex flex-col gap-3">
+<div class="flex items-center gap-3 p-3 bg-red-50 dark:bg-red-900/20 border border-red-100 dark:border-red-800/30 rounded-lg">
+<div class="bg-red-500 text-white size-9 flex items-center justify-center rounded-lg">
+<span class="material-symbols-outlined">payments</span>
+</div>
+<div class="flex-1">
+<p class="text-sm font-semibold text-red-900 dark:text-red-200">5 demandes de retrait</p>
+<p class="text-xs text-red-700 dark:text-red-300">En attente de validation</p>
+</div>
+<button class="text-xs font-bold text-red-600 dark:text-red-400 bg-white dark:bg-red-950 px-3 py-1.5 rounded-lg border border-red-200">Traiter</button>
+</div>
+<div class="flex items-center gap-3 p-3 bg-amber-50 dark:bg-amber-900/20 border border-amber-100 dark:border-amber-800/30 rounded-lg">
+<div class="bg-amber-500 text-white size-9 flex items-center justify-center rounded-lg">
+<span class="material-symbols-outlined">storefront</span>
+</div>
+<div class="flex-1">
+<p class="text-sm font-semibold text-amber-900 dark:text-amber-200">2 boutiques à vérifier</p>
+<p class="text-xs text-amber-700 dark:text-amber-300">Nouveaux enregistrements</p>
+</div>
+<button class="text-xs font-bold text-amber-600 dark:text-amber-400 bg-white dark:bg-amber-950 px-3 py-1.5 rounded-lg border border-amber-200">Vérifier</button>
+</div>
+</div>
+</div>
+<!-- KPI Grid -->
+<div class="grid grid-cols-2 gap-4 p-4">
+<div class="flex flex-col gap-1 rounded-xl p-4 bg-background-light dark:bg-gray-800 border border-gray-100 dark:border-gray-700">
+<p class="text-gray-500 dark:text-gray-400 text-xs font-medium">Vol. d'Affaires</p>
+<p class="text-[#181411] dark:text-white text-xl font-bold leading-tight">25.5M <span class="text-xs font-normal">FC</span></p>
+<div class="flex items-center gap-1 text-[#07880e] text-xs font-bold">
+<span class="material-symbols-outlined text-sm">trending_up</span>
+                    +12.5%
+                </div>
+</div>
+<div class="flex flex-col gap-1 rounded-xl p-4 bg-background-light dark:bg-gray-800 border border-gray-100 dark:border-gray-700">
+<p class="text-gray-500 dark:text-gray-400 text-xs font-medium">Commandes</p>
+<p class="text-[#181411] dark:text-white text-xl font-bold leading-tight">1,240</p>
+<div class="flex items-center gap-1 text-[#07880e] text-xs font-bold">
+<span class="material-symbols-outlined text-sm">trending_up</span>
+                    +5.2%
+                </div>
+</div>
+<div class="flex flex-col gap-1 rounded-xl p-4 bg-background-light dark:bg-gray-800 border border-gray-100 dark:border-gray-700">
+<p class="text-gray-500 dark:text-gray-400 text-xs font-medium">Vendeurs</p>
+<p class="text-[#181411] dark:text-white text-xl font-bold leading-tight">45</p>
+<div class="flex items-center gap-1 text-[#07880e] text-xs font-bold">
+<span class="material-symbols-outlined text-sm">trending_up</span>
+                    +15%
+                </div>
+</div>
+<div class="flex flex-col gap-1 rounded-xl p-4 bg-background-light dark:bg-gray-800 border border-gray-100 dark:border-gray-700">
+<p class="text-gray-500 dark:text-gray-400 text-xs font-medium">Commissions</p>
+<p class="text-[#181411] dark:text-white text-xl font-bold leading-tight">3.8M <span class="text-xs font-normal">FC</span></p>
+<div class="flex items-center gap-1 text-[#07880e] text-xs font-bold">
+<span class="material-symbols-outlined text-sm">trending_up</span>
+                    +8.4%
+                </div>
+</div>
+</div>
+<!-- Sales Chart -->
+<div class="px-4 py-6">
+<h3 class="text-lg font-bold dark:text-white mb-4">Évolution des ventes (30j)</h3>
+<div class="bg-white dark:bg-gray-800 rounded-xl p-4 border border-gray-100 dark:border-gray-700 shadow-sm">
+<div class="flex justify-between items-end h-32 w-full gap-1">
+<div class="bg-primary/20 w-full rounded-t-sm h-[40%]"></div>
+<div class="bg-primary/20 w-full rounded-t-sm h-[55%]"></div>
+<div class="bg-primary/20 w-full rounded-t-sm h-[45%]"></div>
+<div class="bg-primary/20 w-full rounded-t-sm h-[70%]"></div>
+<div class="bg-primary/20 w-full rounded-t-sm h-[60%]"></div>
+<div class="bg-primary/20 w-full rounded-t-sm h-[85%]"></div>
+<div class="bg-primary w-full rounded-t-sm h-[95%]"></div>
+<div class="bg-primary/20 w-full rounded-t-sm h-[75%]"></div>
+<div class="bg-primary/20 w-full rounded-t-sm h-[65%]"></div>
+<div class="bg-primary/20 w-full rounded-t-sm h-[80%]"></div>
+</div>
+<div class="flex justify-between mt-4">
+<p class="text-gray-400 text-[10px] font-bold uppercase tracking-wider">01 Jan</p>
+<p class="text-gray-400 text-[10px] font-bold uppercase tracking-wider">15 Jan</p>
+<p class="text-gray-400 text-[10px] font-bold uppercase tracking-wider">30 Jan</p>
+</div>
+</div>
+</div>
+<!-- Performance by Category -->
+<div class="px-4 py-2">
+<h3 class="text-lg font-bold dark:text-white mb-4">Performance par Catégorie</h3>
+<div class="flex flex-col gap-4 bg-white dark:bg-gray-800 rounded-xl p-5 border border-gray-100 dark:border-gray-700 shadow-sm">
+<div>
+<div class="flex justify-between mb-1.5">
+<span class="text-sm font-medium dark:text-gray-200">Mode &amp; Beauté</span>
+<span class="text-sm font-bold text-primary">45%</span>
+</div>
+<div class="w-full bg-gray-100 dark:bg-gray-700 rounded-full h-2">
+<div class="bg-primary h-2 rounded-full" style="width: 45%"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between mb-1.5">
+<span class="text-sm font-medium dark:text-gray-200">Électronique</span>
+<span class="text-sm font-bold text-primary">30%</span>
+</div>
+<div class="w-full bg-gray-100 dark:bg-gray-700 rounded-full h-2">
+<div class="bg-primary h-2 rounded-full opacity-80" style="width: 30%"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between mb-1.5">
+<span class="text-sm font-medium dark:text-gray-200">Alimentation</span>
+<span class="text-sm font-bold text-primary">25%</span>
+</div>
+<div class="w-full bg-gray-100 dark:bg-gray-700 rounded-full h-2">
+<div class="bg-primary h-2 rounded-full opacity-60" style="width: 25%"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Top Boutiques -->
+<div class="px-4 py-8">
+<div class="flex items-center justify-between mb-4">
+<h3 class="text-lg font-bold dark:text-white">Top Boutiques</h3>
+<a class="text-primary text-xs font-bold" href="#">Voir tout</a>
+</div>
+<div class="flex flex-col gap-3">
+<div class="flex items-center gap-3 p-3 bg-white dark:bg-gray-800 rounded-xl border border-gray-100 dark:border-gray-700 shadow-sm">
+<div class="size-12 rounded-lg bg-gray-100 dark:bg-gray-700 flex items-center justify-center overflow-hidden">
+<img alt="Boutique Logo" class="size-full object-cover" data-alt="Logo d'une boutique de vêtements moderne" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-dhn_ezlRkK4lorvc7F1ANKgS1JbfhzY-bFtRzO6wTfFUqtznSaPCw0M9fyJOTzIwEk3dWCDp1scl-rkiO0uFlMCIu8-LTpiIQNcEdg9Y9U5fEdTxZouvKXMBX8MxKVpAyNjlLAP4tz10UgTtcWNAsOfEAoIeZimlbIvyxg2Po72sKFcRetceRsPXlOEKiC2K5G_m6JnLo1RJ8wwup8p2XgBa9K7QqfEraUCfszaK_QlwTTNjLGlpGhgtMoNqWeMH_7wI1KdcXMkR"/>
+</div>
+<div class="flex-1">
+<p class="text-sm font-bold dark:text-white">Style Sénégal</p>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-amber-400 text-sm">star</span>
+<span class="text-xs text-gray-500 font-medium">4.9 (240 avis)</span>
+</div>
+</div>
+<div class="text-right">
+<p class="text-sm font-bold text-primary">4.2M FC</p>
+<p class="text-[10px] text-gray-400 font-medium">Ce mois</p>
+</div>
+</div>
+<div class="flex items-center gap-3 p-3 bg-white dark:bg-gray-800 rounded-xl border border-gray-100 dark:border-gray-700 shadow-sm">
+<div class="size-12 rounded-lg bg-gray-100 dark:bg-gray-700 flex items-center justify-center overflow-hidden">
+<img alt="Boutique Logo" class="size-full object-cover" data-alt="Logo d'une boutique high-tech" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBP___MvEA8-rTkvGj0w9RHmYJmmn6NHuyJx0mrkk0DluQfazoY38Ek_LvbxtnUWpsTPx1vYfTRK9UJZBE9uV9OxX7jJgrelPRTo3aSs-YI52thqNtIqNsdZMMwthrk-1gKOScobQphwClRrrSp8om92xKlf0XHXk2PHt6_pKW3wf6u6Vjw8OJLq7vpmrowZ1iHEBIwAW2g7laznH-L9WsKliKFxkPDXg_2pL7Ubfxry-2F8_OUD61epGxspxz6xLmKZsu83HrV4Nng"/>
+</div>
+<div class="flex-1">
+<p class="text-sm font-bold dark:text-white">Tech Master</p>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-amber-400 text-sm">star</span>
+<span class="text-xs text-gray-500 font-medium">4.8 (185 avis)</span>
+</div>
+</div>
+<div class="text-right">
+<p class="text-sm font-bold text-primary">3.8M FC</p>
+<p class="text-[10px] text-gray-400 font-medium">Ce mois</p>
+</div>
+</div>
+<div class="flex items-center gap-3 p-3 bg-white dark:bg-gray-800 rounded-xl border border-gray-100 dark:border-gray-700 shadow-sm">
+<div class="size-12 rounded-lg bg-gray-100 dark:bg-gray-700 flex items-center justify-center overflow-hidden">
+<img alt="Boutique Logo" class="size-full object-cover" data-alt="Logo d'une épicerie fine" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAe-2gpUv81EefyNkqwmY7VU6G_zg0LDh-e5wIMoK-p6yMRGqr7exJC3ZhQlkn6-pRoJfrK0L2FLDMsE8brbK2CDjpgs2QdI88ZRThCr9q0SmE8YDdFQChYg8LqFOTcHiDy7z1DP1jmtOyraTNDcob1HOA4LfnPGXjYhoX_LKaAw1IJJxiXHiFYF3zY40c8VtabiuH7mM6UZlzEWJZdvjPNx-1WiBNaSr_jgGNvsQB7k5pI8A9BHUcU3jSjMNpxU3ii9R9p5VMN2izC"/>
+</div>
+<div class="flex-1">
+<p class="text-sm font-bold dark:text-white">Frais &amp; Bio</p>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-amber-400 text-sm">star</span>
+<span class="text-xs text-gray-500 font-medium">4.7 (312 avis)</span>
+</div>
+</div>
+<div class="text-right">
+<p class="text-sm font-bold text-primary">2.1M FC</p>
+<p class="text-[10px] text-gray-400 font-medium">Ce mois</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Navigation -->
+<div class="fixed bottom-0 left-0 right-0 z-50 max-w-md mx-auto flex gap-2 border-t border-gray-100 dark:border-gray-800 bg-white/95 dark:bg-background-dark/95 backdrop-blur-md px-4 pb-4 pt-2 shadow-lg">
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-primary" href="globaltb.html">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">dashboard</span>
+</div>
+<p class="text-[10px] font-bold leading-normal uppercase tracking-wider">Dashboard</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-gray-400 dark:text-gray-500" href="venddash.html">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">storefront</span>
+</div>
+<p class="text-[10px] font-medium leading-normal uppercase tracking-wider">Vendeurs</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-gray-400 dark:text-gray-500" href="panier.html">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">shopping_bag</span>
+</div>
+<p class="text-[10px] font-medium leading-normal uppercase tracking-wider">Commandes</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-gray-400 dark:text-gray-500" href="reglage.html">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">settings</span>
+</div>
+<p class="text-[10px] font-medium leading-normal uppercase tracking-wider">Réglages</p>
+</a>
+</div>
+</div>
+</body></html>

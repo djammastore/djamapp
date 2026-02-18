@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Djamma - Dashboard Vendeur</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f98006",
+                        "background-light": "#f8f7f5",
+                        "background-dark": "#23190f",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display min-h-screen pb-24">
+<!-- Header Section -->
+<header class="sticky top-0 z-30 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-primary/10">
+<div class="flex items-center justify-between p-4 max-w-7xl mx-auto">
+<div class="flex items-center gap-3">
+<div class="size-10 rounded-lg bg-primary flex items-center justify-center text-white shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined">storefront</span>
+</div>
+<div>
+<h1 class="text-xl font-bold tracking-tight text-slate-900 dark:text-white">Djamma</h1>
+<p class="text-[10px] uppercase tracking-widest font-semibold text-primary">Espace Vendeur</p>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<button class="relative p-2 rounded-full hover:bg-primary/10 text-slate-600 dark:text-slate-300 transition-colors">
+<span class="material-symbols-outlined">notifications</span>
+<span class="absolute top-2 right-2 size-2 bg-red-500 rounded-full border-2 border-white dark:border-background-dark"></span>
+</button>
+<div class="size-10 rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden border-2 border-primary/20">
+<img class="w-full h-full object-cover" data-alt="Photo de profil du vendeur" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGPLjZxCTWB4Ona0p2B9eMhf2htxrKxFfkmtinaRcWb40-U4HVqRFglRwgUrdBmSK7HAvi5rv5Ogpm-wpMyjr2HkJ3u4E0B9Kkr5SzVn879Ay8LWrJ6IfXEvhEEYrIpIrbDnRG22yvH3vpPLmAO7djG0f3BSsOERlGYHrXOP0-rzzxWx3-Dv8_uXcfEzkj0sVHHDYlfdsDaNP-8q5BOdAJtPGxU1npBDm8BJp7YjaKtGUAq1NZzWvJKZy8IahsaU_TQ-bKJclA_q6p"/>
+</div>
+</div>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-4 pt-6 space-y-8">
+<!-- Statistics Section -->
+<section>
+<div class="flex items-center justify-between mb-4">
+<h2 class="text-lg font-bold text-slate-800 dark:text-slate-100">Vue d'ensemble</h2>
+<span class="text-xs font-medium text-slate-500">Aujourd'hui, 24 Mai</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+<!-- Revenus Card -->
+<div class="relative overflow-hidden group bg-primary rounded-xl p-5 shadow-xl shadow-primary/20 transition-transform hover:scale-[1.02]">
+<div class="relative z-10">
+<div class="flex items-center justify-between mb-4">
+<span class="p-2 bg-white/20 rounded-lg text-white material-symbols-outlined">payments</span>
+<span class="text-xs font-bold bg-white/20 px-2 py-1 rounded-full text-white">+12.5%</span>
+</div>
+<p class="text-white/80 text-sm font-medium">Revenus</p>
+<h3 class="text-white text-2xl font-bold mt-1">1.2M <span class="text-sm font-normal">FC</span></h3>
+</div>
+<div class="absolute -right-4 -bottom-4 size-24 bg-white/10 rounded-full blur-2xl group-hover:bg-white/20 transition-colors"></div>
+</div>
+<!-- Ventes Card -->
+<div class="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl p-5 shadow-sm transition-transform hover:scale-[1.02]">
+<div class="flex items-center justify-between mb-4">
+<span class="p-2 bg-emerald-100 dark:bg-emerald-500/20 rounded-lg text-emerald-600 dark:text-emerald-400 material-symbols-outlined">shopping_cart</span>
+<span class="text-xs font-bold text-emerald-600">+5.2%</span>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium">Ventes Totales</p>
+<h3 class="text-slate-900 dark:text-white text-2xl font-bold mt-1">450</h3>
+</div>
+<!-- Dépenses Card -->
+<div class="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl p-5 shadow-sm transition-transform hover:scale-[1.02]">
+<div class="flex items-center justify-between mb-4">
+<span class="p-2 bg-rose-100 dark:bg-rose-500/20 rounded-lg text-rose-600 dark:text-rose-400 material-symbols-outlined">receipt_long</span>
+<span class="text-xs font-bold text-rose-600">-2.1%</span>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium">Dépenses</p>
+<h3 class="text-slate-900 dark:text-white text-2xl font-bold mt-1">300,000 <span class="text-sm font-normal">FC</span></h3>
+</div>
+</div>
+</section>
+<!-- Chart Section -->
+<section class="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl p-6 shadow-sm">
+<div class="flex items-center justify-between mb-6">
+<div>
+<h2 class="text-lg font-bold text-slate-800 dark:text-slate-100">Aperçu Hebdomadaire</h2>
+<p class="text-sm text-slate-500">Volume des ventes (Franc Congolais)</p>
+</div>
+<div class="flex gap-2">
+<button class="px-3 py-1 text-xs font-semibold bg-primary/10 text-primary rounded-full">7 Jours</button>
+<button class="px-3 py-1 text-xs font-semibold text-slate-500 hover:bg-slate-100 rounded-full">30 Jours</button>
+</div>
+</div>
+<div class="w-full">
+<div class="flex items-end gap-1 mb-2">
+<span class="text-3xl font-bold text-slate-900 dark:text-white tracking-tight">850,000 FC</span>
+<span class="text-emerald-500 text-sm font-bold mb-1 flex items-center">
+<span class="material-symbols-outlined text-sm">trending_up</span> +8%
+                    </span>
+</div>
+<div class="h-[200px] w-full mt-4">
+<svg class="w-full h-full" fill="none" preserveaspectratio="none" viewbox="0 0 400 150">
+<defs>
+<lineargradient id="chartGradient" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#f98006" stop-opacity="0.2"></stop>
+<stop offset="100%" stop-color="#f98006" stop-opacity="0"></stop>
+</lineargradient>
+</defs>
+<path d="M0,120 Q50,110 80,60 T160,80 T240,30 T320,70 T400,20 L400,150 L0,150 Z" fill="url(#chartGradient)"></path>
+<path d="M0,120 Q50,110 80,60 T160,80 T240,30 T320,70 T400,20" fill="none" stroke="#f98006" stroke-linecap="round" stroke-width="3"></path>
+</svg>
+<div class="flex justify-between mt-4">
+<span class="text-[10px] font-bold text-slate-400 uppercase">Lun</span>
+<span class="text-[10px] font-bold text-slate-400 uppercase">Mar</span>
+<span class="text-[10px] font-bold text-slate-400 uppercase">Mer</span>
+<span class="text-[10px] font-bold text-slate-400 uppercase">Jeu</span>
+<span class="text-[10px] font-bold text-slate-400 uppercase">Ven</span>
+<span class="text-[10px] font-bold text-slate-400 uppercase">Sam</span>
+<span class="text-[10px] font-bold text-slate-400 uppercase">Dim</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Recent Sales Section -->
+<section class="pb-8">
+<div class="flex items-center justify-between mb-4">
+<h2 class="text-lg font-bold text-slate-800 dark:text-slate-100">Dernières Ventes</h2>
+<a class="text-sm font-semibold text-primary hover:underline" href="global.html">Voir tout</a>
+</div>
+<div class="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl overflow-hidden shadow-sm">
+<div class="divide-y divide-slate-100 dark:divide-slate-700">
+<!-- Sale Item 1 -->
+<div class="flex items-center justify-between p-4 hover:bg-slate-50 dark:hover:bg-slate-700/50 transition-colors">
+<div class="flex items-center gap-3">
+<div class="size-10 rounded-full bg-orange-100 dark:bg-orange-500/20 flex items-center justify-center text-primary font-bold">
+                                AM
+                            </div>
+<div>
+<p class="text-sm font-bold text-slate-900 dark:text-white">Alice Mbuyi</p>
+<p class="text-xs text-slate-500">Il y a 2 heures • #CMD-8421</p>
+</div>
+</div>
+<div class="text-right">
+<p class="text-sm font-bold text-slate-900 dark:text-white">45,000 FC</p>
+<span class="inline-flex items-center rounded-full bg-emerald-100 px-2 py-0.5 text-[10px] font-bold text-emerald-700">Payé</span>
+</div>
+</div>
+<!-- Sale Item 2 -->
+<div class="flex items-center justify-between p-4 hover:bg-slate-50 dark:hover:bg-slate-700/50 transition-colors">
+<div class="flex items-center gap-3">
+<div class="size-10 rounded-full bg-blue-100 dark:bg-blue-500/20 flex items-center justify-center text-blue-600 font-bold">
+                                J K
+                            </div>
+<div>
+<p class="text-sm font-bold text-slate-900 dark:text-white">Jean Kabamba</p>
+<p class="text-xs text-slate-500">Il y a 5 heures • #CMD-8419</p>
+</div>
+</div>
+<div class="text-right">
+<p class="text-sm font-bold text-slate-900 dark:text-white">12,500 FC</p>
+<span class="inline-flex items-center rounded-full bg-emerald-100 px-2 py-0.5 text-[10px] font-bold text-emerald-700">Payé</span>
+</div>
+</div>
+<!-- Sale Item 3 -->
+<div class="flex items-center justify-between p-4 hover:bg-slate-50 dark:hover:bg-slate-700/50 transition-colors">
+<div class="flex items-center gap-3">
+<div class="size-10 rounded-full bg-purple-100 dark:bg-purple-500/20 flex items-center justify-center text-purple-600 font-bold">
+                                SL
+                            </div>
+<div>
+<p class="text-sm font-bold text-slate-900 dark:text-white">Sarah Lukusa</p>
+<p class="text-xs text-slate-500">Hier • #CMD-8395</p>
+</div>
+</div>
+<div class="text-right">
+<p class="text-sm font-bold text-slate-900 dark:text-white">89,000 FC</p>
+<span class="inline-flex items-center rounded-full bg-amber-100 px-2 py-0.5 text-[10px] font-bold text-amber-700">En attente</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 right-0 bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 px-4 pb-6 pt-3 z-50">
+<div class="max-w-md mx-auto flex justify-between items-center">
+<a class="flex flex-col items-center gap-1 group" href="tblivraison.html">
+<span class="material-symbols-outlined text-primary fill-1">dashboard</span>
+<span class="text-[10px] font-bold text-primary uppercase tracking-tighter">Dashboard</span>
+</a>
+<a class="flex flex-col items-center gap-1 group text-slate-400 hover:text-primary transition-colors" href="boutique.html">
+<span class="material-symbols-outlined">storefront</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Boutiques</span>
+</a>
+<div class="relative -mt-12">
+<button class="size-14 bg-primary text-white rounded-full shadow-lg shadow-primary/40 flex items-center justify-center transition-transform active:scale-90">
+<span class="material-symbols-outlined text-3xl">add</span>
+</button>
+</div>
+<a class="flex flex-col items-center gap-1 group text-slate-400 hover:text-primary transition-colors" href="commande.html">
+<span class="material-symbols-outlined">shopping_bag</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Commandes</span>
+</a>
+<a class="flex flex-col items-center gap-1 group text-slate-400 hover:text-primary transition-colors" href="rapports.html">
+<span class="material-symbols-outlined">analytics</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Rapports</span>
+</a>
+</div>
+</nav>
+</body></html>

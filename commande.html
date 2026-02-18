@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+
+<html lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Mes Commandes - Djamma</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f98006",
+                        "background-light": "#f8f7f5",
+                        "background-dark": "#23190f",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .active-tab {
+            border-bottom: 3px solid #f98006;
+            color: #f98006;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark min-h-screen flex flex-col font-display">
+<!-- Header -->
+<header class="sticky top-0 z-20 bg-white/80 backdrop-blur-md dark:bg-background-dark/80 border-b border-primary/10">
+<div class="flex items-center justify-between p-4">
+<button class="flex items-center justify-center size-10 rounded-full hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-background-dark dark:text-white">arrow_back</span>
+</button>
+<h1 class="text-lg font-bold text-background-dark dark:text-white">Mes Commandes</h1>
+<button class="flex items-center justify-center size-10 rounded-full hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-background-dark dark:text-white">more_vert</span>
+</button>
+</div>
+<!-- Filter Tabs -->
+<nav class="flex overflow-x-auto no-scrollbar px-4">
+<button class="flex-none px-4 py-3 text-sm font-semibold active-tab">Toutes</button>
+<button class="flex-none px-4 py-3 text-sm font-semibold text-gray-500 hover:text-primary transition-colors">En cours</button>
+<button class="flex-none px-4 py-3 text-sm font-semibold text-gray-500 hover:text-primary transition-colors">Livrées</button>
+<button class="flex-none px-4 py-3 text-sm font-semibold text-gray-500 hover:text-primary transition-colors">Annulées</button>
+</nav>
+</header>
+<!-- Content -->
+<main class="flex-1 p-4 space-y-4 pb-24">
+<!-- Order Card 1: En Cours -->
+<div class="bg-white dark:bg-zinc-900 rounded-xl shadow-sm border border-primary/5 p-4 flex flex-col gap-4">
+<div class="flex justify-between items-start">
+<div class="space-y-1">
+<p class="text-sm font-bold text-background-dark dark:text-white">#CMD-4829</p>
+<p class="text-xs text-gray-500">14 Mai 2024 • 14:30</p>
+</div>
+<span class="px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider bg-primary/10 text-primary">
+                    En cours
+                </span>
+</div>
+<div class="flex items-center gap-2 overflow-x-auto pb-1">
+<div class="size-16 rounded-lg bg-cover bg-center border border-gray-100 flex-shrink-0" data-alt="Sneakers rouges de sport modernes" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAr7zeSZ_imU52P76DXlM30deYOkpPHopkB24Pqwnad-r0-v03xcERDSR5Eu_LEPr49wRtNAbt2e8jPb88lk_cSJkcnOI1uz5ofOoBPI-zOE3jkY5W7GEfojrw-_UyoB-HGlWUcZq16gzG6Piflvv8mVfTZRz66N2L3G2b0rFQz3-OW-JlBQPjvz1NrYmZvuAtH_NSnMsFn5g24IXhn0j4yHXghhqVnVls7JlCn3cOiQDYC31r2hc-6J67A18rIloSAaTg4V7beNzIL')"></div>
+<div class="size-16 rounded-lg bg-cover bg-center border border-gray-100 flex-shrink-0" data-alt="Montre connectée élégante argentée" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDvPgguUhoMRVfX4Z0vLBVbnwmZrDVVZkq-NvRXUI5gMLP_TxJaYY7ulUYuS2By9rHjfGN0OkertD8ZTTAHvEaVBIOFCPUG_OT8a4j5sIUlXMXma-FbW0K-KRuCuEqjzL0ALwDnnBtSS9QwDgaGnG97U9SxnZb_yj4mvbbf3sfsM7LjjZO8dPYuHnX43cqWCxR4j6rrQesBW7pcOZELV7GM6Bqo7vY6bTVP6fGl3JoYIjeXgDNB-u49FKS3eP2HgBladP7gPxYLmV_D')"></div>
+<div class="size-16 rounded-lg bg-gray-100 flex items-center justify-center text-xs font-bold text-gray-400 border border-gray-100 flex-shrink-0">
+                    +1
+                </div>
+</div>
+<div class="flex justify-between items-center pt-2 border-t border-gray-50 dark:border-zinc-800">
+<div>
+<p class="text-[10px] text-gray-400 uppercase font-semibold">Total</p>
+<p class="text-lg font-bold text-primary">125.000 FC</p>
+</div>
+<button class="bg-primary hover:bg-primary/90 text-white px-5 py-2 rounded-lg text-sm font-bold transition-transform active:scale-95">
+                    Détails
+                </button>
+</div>
+</div>
+<!-- Order Card 2: Livrée -->
+<div class="bg-white dark:bg-zinc-900 rounded-xl shadow-sm border border-primary/5 p-4 flex flex-col gap-4">
+<div class="flex justify-between items-start">
+<div class="space-y-1">
+<p class="text-sm font-bold text-background-dark dark:text-white">#CMD-3912</p>
+<p class="text-xs text-gray-500">10 Mai 2024 • 09:15</p>
+</div>
+<span class="px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider bg-emerald-100 text-emerald-600">
+                    Livrée
+                </span>
+</div>
+<div class="flex items-center gap-2 overflow-x-auto pb-1">
+<div class="size-16 rounded-lg bg-cover bg-center border border-gray-100 flex-shrink-0" data-alt="Casque audio sans fil noir" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB6__BVyCNpF2Mh8hLnEMMdAlxXXSs-EV7AwizQqQGQiOJSzO9K5N0y8o3xFfWs3MKnJsmEFhH0B9gRPk2ZdpOU-EJq5VyoffOAW2cMRzPKU9SA9E4HinkZf8FsbUoCgHeVBzslAEwKSWF2jmMku0FgFbU36JwhqOmRQskyXmV7VHl-T3Xp0s0mx2aXCsF5Z_MUV9cHpkBJnghqkJ1hSllEqfoOW5EieWDi26GBoc15i81g1waqkXMAJl2Tcy6MHjEqR8KskgwfHgDC')"></div>
+</div>
+<div class="flex justify-between items-center pt-2 border-t border-gray-50 dark:border-zinc-800">
+<div>
+<p class="text-[10px] text-gray-400 uppercase font-semibold">Total</p>
+<p class="text-lg font-bold text-primary">45.500 FC</p>
+</div>
+<button class="bg-primary/10 text-primary px-5 py-2 rounded-lg text-sm font-bold hover:bg-primary/20 transition-colors">
+                    Re-commander
+                </button>
+</div>
+</div>
+<!-- Order Card 3: Annulée -->
+<div class="bg-white dark:bg-zinc-900 rounded-xl shadow-sm border border-primary/5 p-4 flex flex-col gap-4 opacity-80">
+<div class="flex justify-between items-start">
+<div class="space-y-1">
+<p class="text-sm font-bold text-background-dark dark:text-white">#CMD-2841</p>
+<p class="text-xs text-gray-500">02 Mai 2024 • 18:45</p>
+</div>
+<span class="px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider bg-red-100 text-red-500">
+                    Annulée
+                </span>
+</div>
+<div class="flex items-center gap-2">
+<div class="size-16 rounded-lg bg-cover bg-center border border-gray-100 flex-shrink-0 grayscale" data-alt="Chaussures de sport noires" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDC6kw77Jn-uQOfnzy_k6y5PltLDIL1mxsZh4DbxY09RZhyvOdMqaUOe7NJNqSPWl5DXD7GJlW-ZAW457LkkCNI77adL2cw9QmQIuc-6Ha2Xi7u06dotTOF7vp-KXb_6cAUyEqU3UaQwG1NXEBXPyZG7BwhMq8ZF3LuwqTqE2oBdOV9f2rNdkW6vqQHUXfTUyyk1QOMziihpuiYea4kuOGi0PAOi46AXdRhdTMRIdpImUd5TWji74badbv6zl60FfNCTxNjOioKELR4')"></div>
+<p class="text-sm text-gray-500">Nike Air Max + 2 autres articles</p>
+</div>
+<div class="flex justify-between items-center pt-2 border-t border-gray-50 dark:border-zinc-800">
+<div>
+<p class="text-[10px] text-gray-400 uppercase font-semibold">Montant remboursé</p>
+<p class="text-lg font-bold text-gray-400 line-through">89.000 FC</p>
+</div>
+<button class="text-gray-400 px-5 py-2 rounded-lg text-sm font-bold border border-gray-200">
+                    Détails
+                </button>
+</div>
+</div>
+<!-- Order Card 4: Livrée -->
+<div class="bg-white dark:bg-zinc-900 rounded-xl shadow-sm border border-primary/5 p-4 flex flex-col gap-4">
+<div class="flex justify-between items-start">
+<div class="space-y-1">
+<p class="text-sm font-bold text-background-dark dark:text-white">#CMD-1234</p>
+<p class="text-xs text-gray-500">28 Avril 2024 • 11:20</p>
+</div>
+<span class="px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider bg-emerald-100 text-emerald-600">
+                    Livrée
+                </span>
+</div>
+<div class="flex items-center gap-2 overflow-x-auto pb-1">
+<div class="size-16 rounded-lg bg-cover bg-center border border-gray-100 flex-shrink-0" data-alt="Appareil photo instantané jaune" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDwdy1SJRnN5h-fxdiIYs1LPnSGwIk_oTm5RE8EUMBpQxrp7LeWRiNstCvvjktsGofppURMswyFvauR6c0kXNxnUXeC07tuwHteJWZlWPdKjgSSwbaStIilaAEOMX8rV20NCOCAoIiita_9OP9l0qX6tFjjg5BYYnAu5TBUu-dwcaGDzxw1oov1AHFYuXF9tdB-4DckwNAqFp_-OYEC0RRp9mKkVOT_f-kGLjN5wPd2wEYjqDEuUDX_2lCJ2LWtLaH8KtzY_avBbRgs')"></div>
+</div>
+<div class="flex justify-between items-center pt-2 border-t border-gray-50 dark:border-zinc-800">
+<div>
+<p class="text-[10px] text-gray-400 uppercase font-semibold">Total</p>
+<p class="text-lg font-bold text-primary">62.000 FC</p>
+</div>
+<button class="bg-primary/10 text-primary px-5 py-2 rounded-lg text-sm font-bold hover:bg-primary/20 transition-colors">
+                    Détails
+                </button>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Bar -->
+<div class="fixed bottom-0 left-0 right-0 bg-white dark:bg-zinc-900 border-t border-primary/10 px-6 py-3 flex justify-between items-center z-30">
+<a class="flex flex-col items-center gap-1 text-gray-400" href="index.html">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px] font-medium">Accueil</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-gray-400" href="recherche.html">
+<span class="material-symbols-outlined">search</span>
+<span class="text-[10px] font-medium">Recherche</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary" href="commande.html">
+<span class="material-symbols-outlined fill-1" style="font-variation-settings: 'FILL' 1;">shopping_bag</span>
+<span class="text-[10px] font-bold">Commandes</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-gray-400" href="profis.html">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-medium">Profil</span>
+</a>
+</div>
+</body></html>

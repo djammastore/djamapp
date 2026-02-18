@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Djamma - Rechercher</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f98006",
+                        "background-light": "#f8f7f5",
+                        "background-dark": "#23190f",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .fill-icon {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-[#181411] dark:text-white font-display min-h-screen">
+<!-- Header & Search Bar -->
+<header class="sticky top-0 z-50 bg-white dark:bg-[#2d2114] border-b border-gray-100 dark:border-white/10 px-4 py-3">
+<div class="flex items-center gap-3">
+<button class="flex items-center justify-center size-10 rounded-full hover:bg-gray-100 dark:hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined text-[#181411] dark:text-white">arrow_back</span>
+</button>
+<div class="flex-1 relative">
+<label class="flex items-center w-full h-11 bg-gray-100 dark:bg-white/5 rounded-xl px-4 group focus-within:ring-2 focus-within:ring-primary/50 transition-all">
+<span class="material-symbols-outlined text-gray-500 mr-2 text-xl">search</span>
+<input class="w-full bg-transparent border-none focus:ring-0 p-0 text-base placeholder:text-gray-500 dark:text-white" placeholder="Rechercher sur Djamma" type="text" value="Sacs"/>
+<button class="flex items-center justify-center">
+<span class="material-symbols-outlined text-gray-400 hover:text-primary transition-colors">cancel</span>
+</button>
+</label>
+</div>
+<button class="flex items-center justify-center size-10 rounded-xl bg-primary/10 dark:bg-primary/20 text-primary">
+<span class="material-symbols-outlined">tune</span>
+</button>
+</div>
+</header>
+<main class="pb-24">
+<!-- Live Suggestions (Triggered state) -->
+<section class="bg-white dark:bg-[#2d2114] border-b border-gray-100 dark:border-white/10 mb-4 animate-in fade-in slide-in-from-top-2 duration-300">
+<div class="flex flex-col">
+<div class="flex items-center justify-between px-6 py-3 hover:bg-gray-50 dark:hover:bg-white/5 cursor-pointer border-b border-gray-50 dark:border-white/5">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-gray-400">search</span>
+<p class="text-base"><span class="font-bold text-primary">Sacs</span> à main</p>
+</div>
+<span class="material-symbols-outlined text-gray-300 text-sm">north_west</span>
+</div>
+<div class="flex items-center justify-between px-6 py-3 hover:bg-gray-50 dark:hover:bg-white/5 cursor-pointer border-b border-gray-50 dark:border-white/5">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-gray-400">search</span>
+<p class="text-base"><span class="font-bold text-primary">Sacs</span> à dos</p>
+</div>
+<span class="material-symbols-outlined text-gray-300 text-sm">north_west</span>
+</div>
+<div class="flex items-center justify-between px-6 py-3 hover:bg-gray-50 dark:hover:bg-white/5 cursor-pointer">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-gray-400">search</span>
+<p class="text-base"><span class="font-bold text-primary">Sacs</span> de voyage</p>
+</div>
+<span class="material-symbols-outlined text-gray-300 text-sm">north_west</span>
+</div>
+</div>
+</section>
+<!-- Recent Searches -->
+<section class="px-4 mb-8">
+<div class="flex items-center justify-between mb-4">
+<h2 class="text-lg font-bold tracking-tight">Recherches récentes</h2>
+<button class="text-primary text-sm font-semibold hover:underline">Tout effacer</button>
+</div>
+<div class="flex flex-wrap gap-2">
+<div class="flex items-center gap-2 bg-white dark:bg-[#2d2114] border border-gray-200 dark:border-white/10 py-2 px-4 rounded-full shadow-sm hover:border-primary transition-colors cursor-pointer group">
+<span class="text-sm font-medium">Chaussures de sport</span>
+<button class="flex items-center justify-center text-gray-400 group-hover:text-primary">
+<span class="material-symbols-outlined text-base">close</span>
+</button>
+</div>
+<div class="flex items-center gap-2 bg-white dark:bg-[#2d2114] border border-gray-200 dark:border-white/10 py-2 px-4 rounded-full shadow-sm hover:border-primary transition-colors cursor-pointer group">
+<span class="text-sm font-medium">iPhone 13</span>
+<button class="flex items-center justify-center text-gray-400 group-hover:text-primary">
+<span class="material-symbols-outlined text-base">close</span>
+</button>
+</div>
+<div class="flex items-center gap-2 bg-white dark:bg-[#2d2114] border border-gray-200 dark:border-white/10 py-2 px-4 rounded-full shadow-sm hover:border-primary transition-colors cursor-pointer group">
+<span class="text-sm font-medium">Montre connectée</span>
+<button class="flex items-center justify-center text-gray-400 group-hover:text-primary">
+<span class="material-symbols-outlined text-base">close</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Popular Categories -->
+<section class="px-4">
+<h2 class="text-lg font-bold tracking-tight mb-4">Catégories populaires</h2>
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
+<div class="flex flex-col items-center gap-2 p-4 bg-white dark:bg-[#2d2114] rounded-xl border border-gray-100 dark:border-white/5 shadow-sm hover:shadow-md transition-shadow cursor-pointer group">
+<div class="size-14 rounded-full bg-blue-50 dark:bg-blue-900/20 flex items-center justify-center text-blue-500 group-hover:bg-primary/10 group-hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-3xl">devices</span>
+</div>
+<span class="text-sm font-semibold">Électronique</span>
+</div>
+<div class="flex flex-col items-center gap-2 p-4 bg-white dark:bg-[#2d2114] rounded-xl border border-gray-100 dark:border-white/5 shadow-sm hover:shadow-md transition-shadow cursor-pointer group">
+<div class="size-14 rounded-full bg-pink-50 dark:bg-pink-900/20 flex items-center justify-center text-pink-500 group-hover:bg-primary/10 group-hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-3xl">apparel</span>
+</div>
+<span class="text-sm font-semibold">Mode</span>
+</div>
+<div class="flex flex-col items-center gap-2 p-4 bg-white dark:bg-[#2d2114] rounded-xl border border-gray-100 dark:border-white/5 shadow-sm hover:shadow-md transition-shadow cursor-pointer group">
+<div class="size-14 rounded-full bg-green-50 dark:bg-green-900/20 flex items-center justify-center text-green-600 group-hover:bg-primary/10 group-hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-3xl">chair</span>
+</div>
+<span class="text-sm font-semibold">Maison</span>
+</div>
+<div class="flex flex-col items-center gap-2 p-4 bg-white dark:bg-[#2d2114] rounded-xl border border-gray-100 dark:border-white/5 shadow-sm hover:shadow-md transition-shadow cursor-pointer group">
+<div class="size-14 rounded-full bg-purple-50 dark:bg-purple-900/20 flex items-center justify-center text-purple-500 group-hover:bg-primary/10 group-hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-3xl">face_5</span>
+</div>
+<span class="text-sm font-semibold">Beauté</span>
+</div>
+</div>
+</section>
+<!-- Suggested for you section (Image placeholder example) -->
+<section class="px-4 mt-8">
+<h2 class="text-lg font-bold tracking-tight mb-4">Découvrir</h2>
+<div class="relative w-full h-48 rounded-xl overflow-hidden bg-gray-200 shadow-lg">
+<div class="absolute inset-0 bg-gradient-to-r from-black/60 to-transparent z-10 p-6 flex flex-col justify-end">
+<span class="bg-primary text-white text-[10px] font-bold uppercase tracking-wider px-2 py-1 rounded w-fit mb-2">Nouveau</span>
+<h3 class="text-white text-xl font-bold leading-tight">Collection Été 2024</h3>
+<p class="text-white/80 text-sm mt-1">Jusqu'à -40% sur les accessoires</p>
+</div>
+<img class="w-full h-full object-cover" data-alt="Bannière promotionnelle mode d'été tendance" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFSYdUDcXR6_oKAYriipCohYWx0BuSQS_cpXXQxgYesj8e3CTeIzx2jpzidKupudVIuKvl4VF6Wr16CNvTF-mMHE5xSmc2OwOVY6dctRBnYiZDcSn5Ey3i5mV0MuePw1cQAmVjrwnylkt6iTA7tJ4AmeTvDQDfLVQkzx2xn9YLNQGjq37Pk-6RR2ivs3wNn0AaiwndeO3soLmrn-k_whxqYkto_9nDBp1OLXcMXQPZxBIPmwDYaq1KM5xXi3u0Fa7c9EqPoFfjgjUS"/>
+</div>
+</section>
+</main>
+<!-- Navigation Bar -->
+<nav class="fixed bottom-0 left-0 right-0 bg-white dark:bg-[#2d2114] border-t border-gray-100 dark:border-white/10 px-6 pb-6 pt-3 flex justify-between items-center z-50">
+<a class="flex flex-col items-center gap-1 text-gray-400" href="index.html">
+<span class="material-symbols-outlined text-2xl">home</span>
+<span class="text-[10px] font-medium uppercase tracking-tight">Accueil</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary" href="recherche.html">
+<span class="material-symbols-outlined fill-icon text-2xl">search</span>
+<span class="text-[10px] font-medium uppercase tracking-tight">Recherche</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-gray-400" href="panier.html">
+<span class="material-symbols-outlined text-2xl">shopping_bag</span>
+<span class="text-[10px] font-medium uppercase tracking-tight">Panier</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-gray-400" href="favoris.html">
+<span class="material-symbols-outlined text-2xl">favorite</span>
+<span class="text-[10px] font-medium uppercase tracking-tight">Favoris</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-gray-400" href="profil.html">
+<span class="material-symbols-outlined text-2xl">person</span>
+<span class="text-[10px] font-medium uppercase tracking-tight">Profil</span>
+</a>
+</nav>
+</body></html>

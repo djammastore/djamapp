@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Djamma - Paramètres</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f98006",
+                        "background-light": "#f8f7f5",
+                        "background-dark": "#23190f",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-[#181411] dark:text-white min-h-screen flex flex-col">
+<!-- Header -->
+<header class="sticky top-0 z-50 bg-white dark:bg-background-dark border-b border-primary/10 px-4 py-4 flex items-center justify-between">
+<div class="flex items-center gap-4">
+<button class="p-2 hover:bg-primary/10 rounded-full transition-colors">
+<span class="material-symbols-outlined text-[#181411] dark:text-white">arrow_back</span>
+</button>
+<h1 class="text-xl font-bold tracking-tight">Paramètres</h1>
+</div>
+<button class="p-2 hover:bg-primary/10 rounded-full transition-colors">
+<span class="material-symbols-outlined text-[#181411] dark:text-white">more_vert</span>
+</button>
+</header>
+<!-- Content -->
+<main class="flex-1 overflow-y-auto pb-24">
+<!-- Section: Mon Compte -->
+<div class="mt-6 px-4">
+<h2 class="text-xs font-bold uppercase tracking-widest text-primary mb-3 px-2">Mon Compte</h2>
+<div class="bg-white dark:bg-[#2d2218] rounded-xl overflow-hidden shadow-sm border border-primary/5">
+<a class="flex items-center gap-4 p-4 hover:bg-primary/5 transition-colors border-b border-background-light dark:border-white/5" href="#">
+<div class="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">person</span>
+</div>
+<div class="flex-1">
+<p class="font-medium">Profil</p>
+<p class="text-xs text-gray-500 dark:text-gray-400">Modifier vos informations personnelles</p>
+</div>
+<span class="material-symbols-outlined text-gray-400">chevron_right</span>
+</a>
+<a class="flex items-center gap-4 p-4 hover:bg-primary/5 transition-colors border-b border-background-light dark:border-white/5" href="#">
+<div class="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<div class="flex-1">
+<p class="font-medium">Adresses de livraison</p>
+<p class="text-xs text-gray-500 dark:text-gray-400">Gérer vos lieux de livraison</p>
+</div>
+<span class="material-symbols-outlined text-gray-400">chevron_right</span>
+</a>
+<a class="flex items-center gap-4 p-4 hover:bg-primary/5 transition-colors" href="#">
+<div class="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">payments</span>
+</div>
+<div class="flex-1">
+<p class="font-medium">Modes de paiement</p>
+<p class="text-xs text-gray-500 dark:text-gray-400">Cartes bancaires et portefeuilles</p>
+</div>
+<span class="material-symbols-outlined text-gray-400">chevron_right</span>
+</a>
+</div>
+</div>
+<!-- Section: Préférences -->
+<div class="mt-8 px-4">
+<h2 class="text-xs font-bold uppercase tracking-widest text-primary mb-3 px-2">Préférences</h2>
+<div class="bg-white dark:bg-[#2d2218] rounded-xl overflow-hidden shadow-sm border border-primary/5">
+<div class="flex items-center gap-4 p-4 border-b border-background-light dark:border-white/5">
+<div class="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">notifications</span>
+</div>
+<div class="flex-1">
+<p class="font-medium">Notifications</p>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-gray-200 peer-focus:outline-none rounded-full peer dark:bg-gray-700 peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all dark:border-gray-600 peer-checked:bg-primary"></div>
+</label>
+</div>
+<a class="flex items-center gap-4 p-4 hover:bg-primary/5 transition-colors border-b border-background-light dark:border-white/5" href="#">
+<div class="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">language</span>
+</div>
+<div class="flex-1">
+<p class="font-medium">Langue</p>
+</div>
+<p class="text-sm font-medium text-primary mr-2">Français</p>
+<span class="material-symbols-outlined text-gray-400">chevron_right</span>
+</a>
+<div class="flex items-center gap-4 p-4">
+<div class="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">dark_mode</span>
+</div>
+<div class="flex-1">
+<p class="font-medium">Mode sombre</p>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-gray-200 peer-focus:outline-none rounded-full peer dark:bg-gray-700 peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all dark:border-gray-600 peer-checked:bg-primary"></div>
+</label>
+</div>
+</div>
+</div>
+<!-- Section: Sécurité -->
+<div class="mt-8 px-4">
+<h2 class="text-xs font-bold uppercase tracking-widest text-primary mb-3 px-2">Sécurité</h2>
+<div class="bg-white dark:bg-[#2d2218] rounded-xl overflow-hidden shadow-sm border border-primary/5">
+<a class="flex items-center gap-4 p-4 hover:bg-primary/5 transition-colors border-b border-background-light dark:border-white/5" href="#">
+<div class="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">lock</span>
+</div>
+<div class="flex-1">
+<p class="font-medium">Changer le mot de passe</p>
+</div>
+<span class="material-symbols-outlined text-gray-400">chevron_right</span>
+</a>
+<a class="flex items-center gap-4 p-4 hover:bg-primary/5 transition-colors" href="#">
+<div class="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">verified_user</span>
+</div>
+<div class="flex-1">
+<p class="font-medium">Authentification à deux facteurs</p>
+</div>
+<span class="material-symbols-outlined text-gray-400">chevron_right</span>
+</a>
+</div>
+</div>
+<!-- Section: Support & Info -->
+<div class="mt-8 px-4">
+<h2 class="text-xs font-bold uppercase tracking-widest text-primary mb-3 px-2">Support &amp; Info</h2>
+<div class="bg-white dark:bg-[#2d2218] rounded-xl overflow-hidden shadow-sm border border-primary/5">
+<a class="flex items-center gap-4 p-4 hover:bg-primary/5 transition-colors border-b border-background-light dark:border-white/5" href="#">
+<div class="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">help</span>
+</div>
+<div class="flex-1">
+<p class="font-medium">Centre d'aide</p>
+</div>
+<span class="material-symbols-outlined text-gray-400">chevron_right</span>
+</a>
+<a class="flex items-center gap-4 p-4 hover:bg-primary/5 transition-colors border-b border-background-light dark:border-white/5" href="#">
+<div class="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">gavel</span>
+</div>
+<div class="flex-1">
+<p class="font-medium">Conditions d'utilisation</p>
+</div>
+<span class="material-symbols-outlined text-gray-400">chevron_right</span>
+</a>
+<a class="flex items-center gap-4 p-4 hover:bg-primary/5 transition-colors" href="#">
+<div class="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">privacy_tip</span>
+</div>
+<div class="flex-1">
+<p class="font-medium">Politique de confidentialité</p>
+</div>
+<span class="material-symbols-outlined text-gray-400">chevron_right</span>
+</a>
+</div>
+</div>
+<!-- Logout Button -->
+<div class="mt-10 px-4 mb-10">
+<button class="w-full py-4 bg-red-50 dark:bg-red-900/10 text-red-600 dark:text-red-400 font-bold rounded-xl border border-red-100 dark:border-red-900/20 flex items-center justify-center gap-2 hover:bg-red-100 transition-colors">
+<span class="material-symbols-outlined">logout</span>
+                Déconnexion
+            </button>
+<p class="text-center text-gray-400 text-xs mt-4 italic">Version 2.4.0 (Djamma App)</p>
+</div>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 right-0 bg-white dark:bg-[#2d2218] border-t border-primary/10 px-4 pb-6 pt-2 flex justify-between items-center z-50">
+<a class="flex flex-col items-center gap-1 text-gray-400" href="index.html">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px] font-medium">Accueil</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-gray-400" href="recherche.html">
+<span class="material-symbols-outlined">search</span>
+<span class="text-[10px] font-medium">Recherche</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-gray-400" href="panier.html">
+<span class="material-symbols-outlined">shopping_cart</span>
+<span class="text-[10px] font-medium">Panier</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-gray-400" href="favoris.html">
+<span class="material-symbols-outlined">favorite</span>
+<span class="text-[10px] font-medium">Favoris</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary" href="reglage.html">
+<span class="material-symbols-outlined font-variation-settings-[ 'FILL'_1]">settings</span>
+<span class="text-[10px] font-medium">Paramètres</span>
+</a>
+</nav>
+</body></html>

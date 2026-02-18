@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+
+<html lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Djamma - Avis Clients</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f98006",
+                        "background-light": "#f8f7f5",
+                        "background-dark": "#23190f",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-[#181411]">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-white dark:bg-background-dark max-w-md mx-auto shadow-xl overflow-x-hidden">
+<!-- Header -->
+<header class="sticky top-0 z-10 flex items-center bg-white/90 dark:bg-background-dark/90 backdrop-blur-md p-4 pb-2 justify-between border-b border-background-light dark:border-white/10">
+<div class="text-[#181411] dark:text-white flex size-10 shrink-0 items-center justify-center cursor-pointer rounded-full hover:bg-background-light dark:hover:bg-white/10">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<h1 class="text-[#181411] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Djamma Store</h1>
+<div class="flex w-10 items-center justify-end">
+<button class="flex items-center justify-center rounded-full size-10 bg-transparent text-[#181411] dark:text-white hover:bg-background-light dark:hover:bg-white/10">
+<span class="material-symbols-outlined">share</span>
+</button>
+</div>
+</header>
+<!-- Rating Summary -->
+<section class="flex flex-wrap gap-x-8 gap-y-6 p-6 bg-white dark:bg-background-dark">
+<div class="flex flex-col gap-2">
+<p class="text-[#181411] dark:text-white text-5xl font-black leading-tight tracking-[-0.033em]">4.8</p>
+<div class="flex gap-0.5 text-primary">
+<span class="material-symbols-outlined text-[22px] fill-1">star</span>
+<span class="material-symbols-outlined text-[22px] fill-1">star</span>
+<span class="material-symbols-outlined text-[22px] fill-1">star</span>
+<span class="material-symbols-outlined text-[22px] fill-1">star</span>
+<span class="material-symbols-outlined text-[22px]">star_half</span>
+</div>
+<p class="text-[#8c755f] dark:text-white/60 text-sm font-medium">124 avis vérifiés</p>
+</div>
+<div class="grid min-w-[200px] flex-1 grid-cols-[24px_1fr_40px] items-center gap-y-2.5">
+<p class="text-[#181411] dark:text-white text-xs font-bold">5</p>
+<div class="flex h-2 flex-1 overflow-hidden rounded-full bg-background-light dark:bg-white/10">
+<div class="rounded-full bg-primary" style="width: 75%;"></div>
+</div>
+<p class="text-[#8c755f] dark:text-white/60 text-xs font-medium text-right">75%</p>
+<p class="text-[#181411] dark:text-white text-xs font-bold">4</p>
+<div class="flex h-2 flex-1 overflow-hidden rounded-full bg-background-light dark:bg-white/10">
+<div class="rounded-full bg-primary" style="width: 15%;"></div>
+</div>
+<p class="text-[#8c755f] dark:text-white/60 text-xs font-medium text-right">15%</p>
+<p class="text-[#181411] dark:text-white text-xs font-bold">3</p>
+<div class="flex h-2 flex-1 overflow-hidden rounded-full bg-background-light dark:bg-white/10">
+<div class="rounded-full bg-primary" style="width: 5%;"></div>
+</div>
+<p class="text-[#8c755f] dark:text-white/60 text-xs font-medium text-right">5%</p>
+<p class="text-[#181411] dark:text-white text-xs font-bold">2</p>
+<div class="flex h-2 flex-1 overflow-hidden rounded-full bg-background-light dark:border-white/10">
+<div class="rounded-full bg-primary" style="width: 3%;"></div>
+</div>
+<p class="text-[#8c755f] dark:text-white/60 text-xs font-medium text-right">3%</p>
+<p class="text-[#181411] dark:text-white text-xs font-bold">1</p>
+<div class="flex h-2 flex-1 overflow-hidden rounded-full bg-background-light dark:bg-white/10">
+<div class="rounded-full bg-primary" style="width: 2%;"></div>
+</div>
+<p class="text-[#8c755f] dark:text-white/60 text-xs font-medium text-right">2%</p>
+</div>
+</section>
+<!-- Filters -->
+<div class="flex gap-2.5 p-4 overflow-x-auto no-scrollbar bg-white dark:bg-background-dark border-b border-background-light dark:border-white/10">
+<button class="flex h-9 shrink-0 items-center justify-center rounded-xl bg-primary px-5 transition-colors">
+<p class="text-white text-sm font-semibold">Tous</p>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center rounded-xl bg-background-light dark:bg-white/10 px-5 hover:bg-primary/10 transition-colors">
+<p class="text-[#181411] dark:text-white text-sm font-semibold">Avec photos</p>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center rounded-xl bg-background-light dark:bg-white/10 px-5 hover:bg-primary/10 transition-colors">
+<p class="text-[#181411] dark:text-white text-sm font-semibold">Le plus récent</p>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center rounded-xl bg-background-light dark:bg-white/10 px-5 hover:bg-primary/10 transition-colors">
+<div class="flex items-center gap-1">
+<p class="text-[#181411] dark:text-white text-sm font-semibold">5</p>
+<span class="material-symbols-outlined text-primary text-sm fill-1">star</span>
+</div>
+</button>
+</div>
+<!-- Recent Reviews Title -->
+<div class="bg-background-light/50 dark:bg-white/5 px-4 py-3">
+<h3 class="text-[#181411] dark:text-white text-md font-bold leading-tight uppercase tracking-wider">Avis récents</h3>
+</div>
+<!-- Individual Reviews List -->
+<div class="flex flex-col bg-white dark:bg-background-dark">
+<!-- Review Card 1 -->
+<article class="p-4 border-b border-background-light dark:border-white/5">
+<div class="flex items-center justify-between mb-2">
+<div class="flex items-center gap-3">
+<div class="size-10 rounded-full overflow-hidden bg-primary/20 flex items-center justify-center text-primary font-bold">SM</div>
+<div>
+<p class="text-[#181411] dark:text-white font-bold text-sm">Sarah M.</p>
+<div class="flex items-center gap-1 text-[10px] text-green-600 font-bold uppercase">
+<span class="material-symbols-outlined text-xs">verified_user</span>
+                                Achat vérifié
+                            </div>
+</div>
+</div>
+<p class="text-[#8c755f] dark:text-white/40 text-[11px]">Il y a 2 jours</p>
+</div>
+<div class="flex gap-0.5 text-primary mb-2">
+<span class="material-symbols-outlined text-[18px] fill-1">star</span>
+<span class="material-symbols-outlined text-[18px] fill-1">star</span>
+<span class="material-symbols-outlined text-[18px] fill-1">star</span>
+<span class="material-symbols-outlined text-[18px] fill-1">star</span>
+<span class="material-symbols-outlined text-[18px] fill-1">star</span>
+</div>
+<p class="text-[#181411] dark:text-white text-sm leading-relaxed mb-3">
+                    Absolument ravie de mon achat chez Djamma ! La qualité est au rendez-vous et la livraison a été ultra rapide. Je recommande vivement ce store pour le sérieux.
+                </p>
+<div class="flex gap-2 overflow-x-auto no-scrollbar">
+<img class="size-20 rounded-lg object-cover cursor-pointer" data-alt="Baskets rouges élégantes de sport" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_qpxw3S7PJ2Nu5eroYXtphKXdAPF1UqagwbKz7i8HldJrZcPuKHAhqYLlLhUBz4Ny0bYfJ3Yb2pq4yqtV2BJ2WPnATmuiKqx8CWPQpIih9Qz0raQBQzqlknI9VMZ4vpW19Bt0X0it5UM0JTKF2VJWpSpJgR3MsaF0OjfaBJypNHTJOeHlQ3MvY_km7GJ5mHiuS48P8zH8mTGAkpQpp_7eot8S7hJ3HuoFEUEIvMPpk7roT-YFsa0EpCP9L71TWK1vkgUImdh4GQAv"/>
+<img class="size-20 rounded-lg object-cover cursor-pointer" data-alt="Détail de la semelle des baskets" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCvsg9LN2eLl3fvm1Ne0To_N3CaSK2VdQV6Zsjpfe5rkiGO--uXyJlwuUIzs1d2X3YjCYZUZUN3P_FzMhssxSXxdOOcWX5Gn1vah6Naj5s2jXNDQsRgBMoL6K0K1EFp406qZurcCh-obGv5r3UAQvfNY4A7MCphNXeZGcC-Oh0fQgoCWRNQhqqHsRowIYA7Kic6HPwx4lL3CO5e667NOQaP3oOHEE2mJ0GTI6Edim7Hehf53GrTKR7n_j5Jyc4yeob577QFSzmkGEhZ"/>
+</div>
+<div class="mt-4 flex items-center gap-4">
+<button class="flex items-center gap-1 text-xs font-medium text-[#8c755f] dark:text-white/60">
+<span class="material-symbols-outlined text-sm">thumb_up</span>
+                        Utile (12)
+                    </button>
+<button class="flex items-center gap-1 text-xs font-medium text-[#8c755f] dark:text-white/60">
+<span class="material-symbols-outlined text-sm">chat_bubble</span>
+                        Répondre
+                    </button>
+</div>
+</article>
+<!-- Review Card 2 -->
+<article class="p-4 border-b border-background-light dark:border-white/5">
+<div class="flex items-center justify-between mb-2">
+<div class="flex items-center gap-3">
+<div class="size-10 rounded-full overflow-hidden bg-primary/20 flex items-center justify-center text-primary font-bold">JP</div>
+<div>
+<p class="text-[#181411] dark:text-white font-bold text-sm">Jean-Paul K.</p>
+<div class="flex items-center gap-1 text-[10px] text-green-600 font-bold uppercase">
+<span class="material-symbols-outlined text-xs">verified_user</span>
+                                Achat vérifié
+                            </div>
+</div>
+</div>
+<p class="text-[#8c755f] dark:text-white/40 text-[11px]">Il y a 1 semaine</p>
+</div>
+<div class="flex gap-0.5 text-primary mb-2">
+<span class="material-symbols-outlined text-[18px] fill-1">star</span>
+<span class="material-symbols-outlined text-[18px] fill-1">star</span>
+<span class="material-symbols-outlined text-[18px] fill-1">star</span>
+<span class="material-symbols-outlined text-[18px] fill-1">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+</div>
+<p class="text-[#181411] dark:text-white text-sm leading-relaxed mb-3">
+                    Produit conforme à la description. J'enlève une étoile car le carton était un peu abîmé à l'arrivée, mais le contenu était intact.
+                </p>
+<div class="mt-4 flex items-center gap-4">
+<button class="flex items-center gap-1 text-xs font-medium text-[#8c755f] dark:text-white/60">
+<span class="material-symbols-outlined text-sm">thumb_up</span>
+                        Utile (4)
+                    </button>
+<button class="flex items-center gap-1 text-xs font-medium text-[#8c755f] dark:text-white/60">
+<span class="material-symbols-outlined text-sm">chat_bubble</span>
+                        Répondre
+                    </button>
+</div>
+</article>
+<!-- Review Card 3 -->
+<article class="p-4 border-b border-background-light dark:border-white/5">
+<div class="flex items-center justify-between mb-2">
+<div class="flex items-center gap-3">
+<div class="size-10 rounded-full overflow-hidden bg-primary/20 flex items-center justify-center text-primary font-bold">AD</div>
+<div>
+<p class="text-[#181411] dark:text-white font-bold text-sm">Amadou D.</p>
+<div class="flex items-center gap-1 text-[10px] text-[#8c755f] dark:text-white/40 font-bold uppercase">
+<span class="material-symbols-outlined text-xs">person</span>
+                                Utilisateur invité
+                            </div>
+</div>
+</div>
+<p class="text-[#8c755f] dark:text-white/40 text-[11px]">Il y a 2 semaines</p>
+</div>
+<div class="flex gap-0.5 text-primary mb-2">
+<span class="material-symbols-outlined text-[18px] fill-1">star</span>
+<span class="material-symbols-outlined text-[18px] fill-1">star</span>
+<span class="material-symbols-outlined text-[18px] fill-1">star</span>
+<span class="material-symbols-outlined text-[18px] fill-1">star</span>
+<span class="material-symbols-outlined text-[18px] fill-1">star</span>
+</div>
+<p class="text-[#181411] dark:text-white text-sm leading-relaxed mb-3">
+                    Super expérience. Je commanderai à nouveau sans hésiter. Le service client est très réactif sur WhatsApp.
+                </p>
+<div class="mt-4 flex items-center gap-4">
+<button class="flex items-center gap-1 text-xs font-medium text-[#8c755f] dark:text-white/60">
+<span class="material-symbols-outlined text-sm">thumb_up</span>
+                        Utile (2)
+                    </button>
+<button class="flex items-center gap-1 text-xs font-medium text-[#8c755f] dark:text-white/60">
+<span class="material-symbols-outlined text-sm">chat_bubble</span>
+                        Répondre
+                    </button>
+</div>
+</article>
+</div>
+<!-- Spacer for bottom nav -->
+<div class="h-24"></div>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-md bg-white dark:bg-background-dark border-t border-background-light dark:border-white/10 px-4 pb-6 pt-2">
+<div class="flex gap-2">
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-[#8c755f] dark:text-white/40" href="index.html">
+<span class="material-symbols-outlined text-[24px]">home</span>
+<p class="text-[10px] font-bold leading-normal uppercase">Accueil</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-primary" href="boutique.html">
+<span class="material-symbols-outlined text-[24px] fill-1">storefront</span>
+<p class="text-[10px] font-bold leading-normal uppercase">Boutiques</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-[#8c755f] dark:text-white/40" href="panier.html">
+<div class="relative">
+<span class="material-symbols-outlined text-[24px]">shopping_cart</span>
+<span class="absolute -top-1 -right-1 flex h-4 w-4 items-center justify-center rounded-full bg-primary text-[8px] font-bold text-white">3</span>
+</div>
+<p class="text-[10px] font-bold leading-normal uppercase">Panier</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-[#8c755f] dark:text-white/40" href="favoris.html">
+<span class="material-symbols-outlined text-[24px]">favorite</span>
+<p class="text-[10px] font-bold leading-normal uppercase">Favoris</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-[#8c755f] dark:text-white/40" href="profis.html">
+<span class="material-symbols-outlined text-[24px]">person</span>
+<p class="text-[10px] font-bold leading-normal uppercase">Profil</p>
+</a>
+</div>
+</nav>
+</div>
+</body></html>

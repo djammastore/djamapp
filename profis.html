@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+
+<html lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f98006",
+                        "background-light": "#f8f7f5",
+                        "background-dark": "#23190f",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-[#181411] min-h-screen flex flex-col">
+<!-- Top Header -->
+<header class="bg-white dark:bg-[#2d2218] px-4 py-4 flex items-center justify-between sticky top-0 z-10 border-b border-primary/10">
+<button class="p-2 hover:bg-primary/5 rounded-full transition-colors">
+<span class="material-symbols-outlined text-[#181411] dark:text-white">arrow_back</span>
+</button>
+<h1 class="text-lg font-bold tracking-tight dark:text-white">Profil</h1>
+<button class="p-2 hover:bg-primary/5 rounded-full transition-colors">
+<span class="material-symbols-outlined text-[#181411] dark:text-white">settings</span>
+</button>
+</header>
+<main class="flex-1 overflow-y-auto">
+<!-- Profile Info Section -->
+<section class="bg-white dark:bg-[#2d2218] pt-8 pb-6 px-4 mb-4 shadow-sm">
+<div class="flex flex-col items-center">
+<div class="relative mb-4">
+<div class="w-28 h-28 rounded-full border-4 border-primary/20 p-1">
+<img alt="Photo de profil de l'utilisateur" class="w-full h-full rounded-full object-cover shadow-md" data-alt="Portrait d'un homme souriant pour le profil" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOWgYe42pDt0ljMR9mHtJ3KlD29gKfv0VHPgQQqt1LtFrGcIiwM8G47XhhwS9dcTT2GL5RK4fCc63UdbHzbLq62joVdIRi6w3tggFIpF1I90YAOtE7MjZMjL0XgQQYlTkKbkVs0i45-DiLQbir81by6cg3EkpSQnYgWOaRGdK4Hs8qr5gWxi1zFmJgySWuVyRc6_-ADidRdwztdAbyCn85kwBwjL-u2kEZqCCZpp3bZtlBQyvrYCyEZ-vVsGyBciPpUMh_c2ij62hu"/>
+</div>
+<button class="absolute bottom-0 right-0 bg-primary text-white p-2 rounded-full border-2 border-white dark:border-[#2d2218] shadow-lg">
+<span class="material-symbols-outlined text-sm leading-none">edit</span>
+</button>
+</div>
+<h2 class="text-xl font-bold dark:text-white">Jean-Claude Djamma</h2>
+<p class="text-[#8c755f] dark:text-primary/70 text-sm">jc.djamma@email.com</p>
+<div class="mt-4 flex gap-2">
+<span class="px-3 py-1 bg-primary/10 text-primary text-xs font-semibold rounded-full">Client Premium</span>
+<span class="px-3 py-1 bg-green-100 text-green-700 text-xs font-semibold rounded-full">Vérifié</span>
+</div>
+</div>
+</section>
+<!-- Menu Options Group 1 -->
+<section class="px-4 mb-6">
+<h3 class="text-xs font-bold uppercase tracking-wider text-[#8c755f] dark:text-primary/50 mb-3 ml-1">Mon activité</h3>
+<div class="bg-white dark:bg-[#2d2218] rounded-xl shadow-sm border border-primary/5 overflow-hidden">
+<a class="flex items-center gap-4 px-4 py-4 hover:bg-primary/5 transition-colors border-b border-gray-50 dark:border-primary/5" href="#">
+<div class="bg-primary/10 p-2 rounded-lg">
+<span class="material-symbols-outlined text-primary">shopping_bag</span>
+</div>
+<span class="flex-1 font-medium dark:text-white">Mes Commandes</span>
+<span class="material-symbols-outlined text-[#8c755f]">chevron_right</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-4 hover:bg-primary/5 transition-colors border-b border-gray-50 dark:border-primary/5" href="#">
+<div class="bg-primary/10 p-2 rounded-lg">
+<span class="material-symbols-outlined text-primary">location_on</span>
+</div>
+<span class="flex-1 font-medium dark:text-white">Adresses de livraison</span>
+<span class="material-symbols-outlined text-[#8c755f]">chevron_right</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-4 hover:bg-primary/5 transition-colors" href="#">
+<div class="bg-primary/10 p-2 rounded-lg">
+<span class="material-symbols-outlined text-primary">payments</span>
+</div>
+<span class="flex-1 font-medium dark:text-white">Modes de paiement</span>
+<span class="material-symbols-outlined text-[#8c755f]">chevron_right</span>
+</a>
+</div>
+</section>
+<!-- Menu Options Group 2 -->
+<section class="px-4 mb-6">
+<h3 class="text-xs font-bold uppercase tracking-wider text-[#8c755f] dark:text-primary/50 mb-3 ml-1">Assistance &amp; Compte</h3>
+<div class="bg-white dark:bg-[#2d2218] rounded-xl shadow-sm border border-primary/5 overflow-hidden">
+<a class="flex items-center gap-4 px-4 py-4 hover:bg-primary/5 transition-colors border-b border-gray-50 dark:border-primary/5" href="#">
+<div class="bg-primary/10 p-2 rounded-lg">
+<span class="material-symbols-outlined text-primary">settings_applications</span>
+</div>
+<span class="flex-1 font-medium dark:text-white">Paramètres</span>
+<span class="material-symbols-outlined text-[#8c755f]">chevron_right</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-4 hover:bg-primary/5 transition-colors" href="#">
+<div class="bg-primary/10 p-2 rounded-lg">
+<span class="material-symbols-outlined text-primary">help</span>
+</div>
+<span class="flex-1 font-medium dark:text-white">Aide &amp; FAQ</span>
+<span class="material-symbols-outlined text-[#8c755f]">chevron_right</span>
+</a>
+</div>
+</section>
+<!-- Logout Section -->
+<section class="px-4 mb-24">
+<button class="w-full flex items-center justify-center gap-3 py-4 bg-white dark:bg-[#2d2218] text-red-500 font-bold rounded-xl border border-red-100 dark:border-red-900/30 shadow-sm active:scale-[0.98] transition-all">
+<span class="material-symbols-outlined">logout</span>
+                Déconnexion
+            </button>
+<p class="text-center text-[#8c755f] text-xs mt-6 opacity-60">Djamma App v2.4.1</p>
+</section>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 right-0 bg-white dark:bg-[#2d2218] border-t border-primary/10 px-6 py-2 pb-6 flex justify-between items-center z-20">
+<a class="flex flex-col items-center gap-1 group" href="index.html">
+<span class="material-symbols-outlined text-[#8c755f] group-hover:text-primary transition-colors">home</span>
+<span class="text-[10px] font-medium text-[#8c755f] group-hover:text-primary">Accueil</span>
+</a>
+<a class="flex flex-col items-center gap-1 group" href="recherche.html">
+<span class="material-symbols-outlined text-[#8c755f] group-hover:text-primary transition-colors">search</span>
+<span class="text-[10px] font-medium text-[#8c755f] group-hover:text-primary">Recherche</span>
+</a>
+<a class="flex flex-col items-center gap-1 group" href="panier.html">
+<div class="relative">
+<span class="material-symbols-outlined text-[#8c755f] group-hover:text-primary transition-colors">shopping_cart</span>
+<span class="absolute -top-1 -right-1 bg-primary text-white text-[8px] font-bold px-1 rounded-full">2</span>
+</div>
+<span class="text-[10px] font-medium text-[#8c755f] group-hover:text-primary">Panier</span>
+</a>
+<a class="flex flex-col items-center gap-1 group" href="favoris.html">
+<span class="material-symbols-outlined text-primary font-bold" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="text-[10px] font-bold text-primary">Profil</span>
+</a>
+</nav>
+</body></html>

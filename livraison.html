@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+
+<html lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Suivi Djamma - Kinshasa</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f98006",
+                        "background-light": "#f8f7f5",
+                        "background-dark": "#23190f",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>.map-container {
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuDVnaeIiJNk9rwart40azy4s9FyE3PhrhtgtqSkBrXo6b5hhd0lupjzfQsfuVLu5Bv59Qvwet9gXw02XUXYGjuzcR0jSIfCguUPFbu0aMOuqs269zV4gYug2h6mPQ9uZ4zL-_FCZIGnT0jNOp6fh1ei19nB586R1JB7a8p8VViGb_LD2koRH7Qs52eLOqUDI0DynDwCW2miunyrgRlhF0g6Faznar0DXHqnwOOENEOt9xGCFoToOWerUlbGtXfuogpAkd0hjgbFvgx-);
+    background-size: cover;
+    background-position: center
+    }
+.route-line {
+    stroke: #f98006;
+    stroke-width: 6;
+    stroke-linecap: round;
+    fill: none;
+    filter: drop-shadow(0 0 4px rgba(249, 128, 6, 0.4))
+    }</style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 antialiased overflow-hidden">
+<!-- Main Container -->
+<div class="relative flex h-screen w-full flex-col overflow-hidden">
+<!-- Header Overlay -->
+<div class="absolute top-0 left-0 right-0 z-20 p-4">
+<div class="flex items-center justify-between">
+
+<a class="flex flex-col items-center gap-1 text-primary group" href="index.html">
+<button class="flex size-11 items-center justify-center rounded-xl bg-white/90 backdrop-blur-md shadow-lg text-slate-800 ">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+</a>
+
+<div class="flex flex-col items-center">
+<h1 class="text-slate-900 font-bold text-lg drop-shadow-sm">Suivi Djamma</h1>
+<span class="text-xs font-semibold bg-primary/10 text-primary px-2 py-0.5 rounded-full uppercase tracking-wider">Commande #2904</span>
+</div>
+<button class="flex size-11 items-center justify-center rounded-xl bg-white/90 backdrop-blur-md shadow-lg text-slate-800">
+<span class="material-symbols-outlined">help_outline</span>
+</button>
+</div>
+</div>
+<!-- Full Screen Map View -->
+<div class="relative flex-1 w-full bg-slate-200 map-container" data-alt="Carte détaillée de la ville de Kinshasa avec rues et bâtiments" data-location="Kinshasa, DR Congo" style="">
+<!-- SVG Overlay for Route and Markers -->
+<svg class="absolute inset-0 w-full h-full pointer-events-none" viewbox="0 0 400 800" xmlns="http://www.w3.org/2000/svg">
+<!-- Simple Curved Route Path -->
+<path class="route-line" d="M 100 600 Q 150 500 250 450 T 300 200"></path>
+<!-- Shop Marker (Origin) -->
+<circle cx="100" cy="600" fill="white" r="10" stroke="#1e293b" stroke-width="2"></circle>
+<foreignobject height="30" width="30" x="85" y="585">
+<div class="flex items-center justify-center text-slate-800">
+<span class="material-symbols-outlined text-[18px]">storefront</span>
+</div>
+</foreignobject>
+<!-- Home Marker (Destination) -->
+<circle cx="300" cy="200" fill="white" r="10" stroke="#1e293b" stroke-width="2"></circle>
+<foreignobject height="30" width="30" x="285" y="185">
+<div class="flex items-center justify-center text-slate-800">
+<span class="material-symbols-outlined text-[18px]">home</span>
+</div>
+</foreignobject>
+<!-- Delivery Marker (Current Position) -->
+<g transform="translate(210, 470)">
+<circle class="animate-pulse opacity-20" fill="#f98006" r="22"></circle>
+<circle fill="#f98006" r="16"></circle>
+<foreignobject height="24" width="24" x="-12" y="-12">
+<div class="flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-[18px]">moped</span>
+</div>
+</foreignobject>
+</g>
+</svg>
+<!-- Map Controls -->
+<div class="absolute right-4 top-1/2 -translate-y-1/2 flex flex-col gap-2">
+<button class="flex size-10 items-center justify-center rounded-lg bg-white shadow-md text-slate-700">
+<span class="material-symbols-outlined">add</span>
+</button>
+<button class="flex size-10 items-center justify-center rounded-lg bg-white shadow-md text-slate-700">
+<span class="material-symbols-outlined">remove</span>
+</button>
+<button class="mt-2 flex size-10 items-center justify-center rounded-lg bg-primary text-white shadow-md">
+<span class="material-symbols-outlined">my_location</span>
+</button>
+</div>
+</div>
+<!-- Floating Bottom Panel (Information Panel) -->
+<div class="absolute bottom-0 left-0 right-0 z-30 px-4 pb-8">
+<div class="mx-auto max-w-lg bg-white rounded-xl shadow-[0_-8px_30px_rgb(0,0,0,0.12)] overflow-hidden">
+<!-- Handle for visual swipe cue -->
+<div class="flex h-1.5 w-full items-center justify-center py-4">
+<div class="h-1 w-12 rounded-full bg-slate-200"></div>
+</div>
+<div class="px-6 pb-6">
+<!-- Status Header -->
+<div class="flex items-center justify-between mb-4">
+<div>
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-primary/10 text-primary text-xs font-bold uppercase tracking-wide mb-1">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+</span>
+                                Livreur en route
+                            </span>
+<h2 class="text-slate-900 text-2xl font-bold leading-none">Arrivée à 14:45</h2>
+</div>
+<div class="text-right">
+<p class="text-primary text-3xl font-black leading-none">12</p>
+<p class="text-slate-400 text-xs font-medium uppercase">Minutes</p>
+</div>
+</div>
+<div class="h-px w-full bg-slate-100 mb-6"></div>
+<!-- Delivery Driver Details -->
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="relative">
+<div class="size-14 rounded-full bg-slate-100 border-2 border-primary/20 bg-cover bg-center" data-alt="Portrait du livreur Moussa souriant" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCZ1XwUERcmguhPfahQWG-8t0Cp44r6V8LG7yza4I4fSp7B3qCp3CFSf7IWfLwU1bm4m1pMlPI0KC1goJZz7mAtaXtwWdYSrOEi4B0Eg_u2alses-LTjSZw_0m3o36C8ZEEwt6Fq9BXkbf0vneBlv2PjH3hH53DPTAgckS6_QGoVFmIRKw7z4cJOHoMa4rB86MyD2KgGabbgMWkcA-1OqKJxDVf8txsLBAmJmRSzN2VPwOpHNqmrud3GOX6_FG9ApVNBS9WQKog7kp8');"></div>
+<div class="absolute -bottom-1 -right-1 size-6 rounded-full bg-white border border-slate-100 flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-primary text-[14px] font-bold">star</span>
+</div>
+</div>
+<div class="flex flex-col">
+<p class="text-slate-900 font-bold text-lg leading-tight">Moussa</p>
+<div class="flex items-center gap-2 text-slate-500 text-sm">
+<span class="material-symbols-outlined text-[16px]">moped</span>
+<span>Scooter • TVS-4091</span>
+</div>
+</div>
+</div>
+<!-- Actions -->
+<div class="flex gap-2">
+<button class="flex size-12 items-center justify-center rounded-xl bg-slate-100 text-slate-700 hover:bg-slate-200 transition-colors">
+<span class="material-symbols-outlined">chat_bubble</span>
+</button>
+<button class="flex items-center gap-2 px-5 h-12 rounded-xl bg-primary text-white font-bold shadow-lg shadow-primary/25 hover:brightness-110 transition-all">
+<span class="material-symbols-outlined">call</span>
+<span>Appeler</span>
+</button>
+</div>
+</div>
+<!-- Delivery Step Info -->
+<div class="mt-6 p-4 rounded-xl bg-slate-50 border border-slate-100 flex items-start gap-3">
+<span class="material-symbols-outlined text-primary mt-0.5">info</span>
+<p class="text-slate-600 text-sm leading-relaxed">
+                            Moussa vient de quitter <span class="font-bold text-slate-800">Boutique Djamma Gombe</span> et se dirige vers votre position.
+                        </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</body></html>
